@@ -9,7 +9,7 @@
   * [3. Liste des EPICS](https://github.com/toruke/Gentlebaby3000/wiki/C.-Backlog#b-liste-des-epic)
   * [4. Intégration](https://github.com/toruke/Gentlebaby3000/wiki/D.-Intégration)
   * [5. Sprints](https://github.com/toruke/Gentlebaby3000/wiki/E.-Sprints)
-  * [6. Technologies utilisés](https://github.com/toruke/Gentlebaby3000/wiki/F.-Technologies)
+  * [6. Technologies utilisés](https://github.com/Hassan-mumu/Oboeru/wiki/F.-Technologies)
   * [7. Méthodologie](https://github.com/toruke/Gentlebaby3000/wiki/G.-M%C3%A9thodologie)
   * [8. Architecture Schémas](https://github.com/toruke/Gentlebaby3000/wiki/H.-Architecture---Sch%C3%A9mas)
   * [9. Testing](https://github.com/toruke/Gentlebaby3000/wiki/I.-Testing)
