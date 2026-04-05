@@ -1,4 +1,3 @@
----
 <div align="center">
   <p>🎓 <strong>Travail de Fin d'Études (TFE) - EPHEC 2026</strong></p>
   <p>&copy; 2026 Alhssanesanée Diallo - Projet <em>Oboeru</em> (Sujet proposé par M.-N. Vroman)</p>
