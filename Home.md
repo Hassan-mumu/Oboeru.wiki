@@ -22,11 +22,6 @@ Ces supports s'adressent en priorité aux personnes souhaitant optimiser leur te
 
 Bien que le projet s'adresse en premier lieu à **l'apprentissage des langues** (notamment avec la gestion de contraintes spécifiques comme les furigana en japonais), son architecture est pensée pour être modulaire. 
 
-Il pourra tout aussi bien être appliqué à d'autres matières selon les centres d'intérêt, telles que:
-* L'anatomie.
-* La géographie.
-* Les statistiques.
-
 ---
 
 ## 🧭 Navigation Rapide
