@@ -1,9 +1,5 @@
 # 6. Technologies
 
-- Liste des technologies utilisées
-- Intérêt, justification du choix
-- Comparaison avec alternatives (tableaux possibles)
-
 Après avoir analysé le cahier des charges, j'ai réalisé que cette étape est cruciale. En effet, les choix technologiques que je vais faire vont directement impacter ma capacité à implémenter les fonctionnalités complexes demandées par ma cliente, notamment tout ce qui touche au traitement audio/vidéo et au parsing de fichiers Excel.
 
 L'application doit d'abord fonctionner sur PC, mais ma cliente envisage à long terme d'avoir des comptes utilisateurs et une application mobile pour écouter les pistes. Après avoir réfléchi aux différentes architectures possibles, **le format d'Application Web (SaaS)** m'apparaît comme le plus judicieux. Il permettra une utilisation immédiate sur PC via un navigateur, centralisera les calculs lourds de génération audio/vidéo sur un serveur, et servira de fondation pour une future application mobile qui se connecterait via une API.
