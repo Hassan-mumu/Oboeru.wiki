@@ -7,51 +7,83 @@ L'application est conçue pour optimiser le temps des utilisateurs en proposant 
 
 ## B. Maquettes ou schémas
 
-### Diagramme de navigation global 
+### 1. Introduction et Objectifs
 
-1. Écran d'Accueil / Import : Zone de dépôt (Drag & Drop) pour le fichier source (Texte/Excel) ou connexion à une source externe (Anki, scan d'image).
+L'interface de l'application Oboeru a été conçue pour répondre à un objectif clair : fournir une application permettant de créer des supports audio et/ou vidéo destinés à l'apprentissage de nouvelles matières. Le défi principal de la conception (UI/UX) était de rendre un processus technique (la conversion de données Excel en pistes audio paramétrables) accessible et intuitif pour tout type d'étudiant.
 
-2. Écran de Paramétrage Global : Sélection des colonnes utiles, filtrage du bruit (ex: "$="), et choix de la matière/langue.
+Le design a été pensé pour minimiser la charge cognitive de l'utilisateur, en séparant clairement la phase de création technique de la phase de révision active.
+### 2. Identité Visuelle et Choix Graphiques
 
-3. Sélection du Module de Sortie :
+L'interface repose sur un design épuré, utilisant la méthode du "Dashboard" (Tableau de bord) avec un système de cartes sur un fond clair.
 
-    - Voie A (Voiture) : Réglage des silences, ordre des langues (ex: Traduction puis Langue cible).
+- Le Vert Forêt : Utilisé comme couleur principale (Header, boutons d'action primaire). Il évoque la concentration, la validation et l'aspect studieux (C'est juste ma couleur préféré..).
 
-    - Voie B (Nuit/Sommeil) : Choix de la musique de fond, configuration des sons neutres (TMR).
+- Le Rose Sakura : Utilisé par touches subtiles (logo, icônes, alertes douces). Il fait écho au thème principal du projet axé sur l'apprentissage du japonais(ça allait bien avec le vert).
 
-    - Voie C (Vidéo) : Options d'affichage (ex: affichage avec ou sans furigana).
+- Typographie et Espacement : Les textes "respirent" grâce à des marges généreuses, évitant l'effet de surcharge souvent présent dans les applications éducatives.
 
-4. Écran de Génération : Barre de progression et téléchargement des fichiers finaux (MP3 avec tags mis à jour, MP4).
+### 3. Parcours Utilisateur (User Flow)
 
-5. Tableau de bord (Statistiques) : Analyse du sommeil et résultats de mémorisation.
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/da6ae0ab-e4f4-4344-a418-26ecea1e4dcb" /><img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7c77e4c6-421a-4f95-bb1e-f4451b45d4eb" />
 
-### Cartographie des fonctionnalités
+### A. Onboarding et Authentification
+Les pages de connexion et d'inscription vont à l'essentiel. L'intégration de la connexion via Google (SSO) a été choisie pour réduire la friction à l'entrée et permettre à l'utilisateur d'accéder immédiatement à son espace de travail.
 
-- Module d'Ingestion de Données :
+#### B. Importation des Données (Nouveau Projet)
 
-    - Parsing de fichiers Excel et Texte.
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/cc0302ae-5d2c-401d-9397-10223a0f635b" />
 
-    - Extraction de texte depuis des images (livres scannés).
+L'écran d'accueil invite immédiatement à l'action. L'application reçoit les données sous format texte (par exemple sous format d'un fichier Excel) et génère un audio ou une vidéo. La zone centrale de glisser-déposer (Drag & Drop) centralise cette action. L'ajout d'options secondaires (Anki, Scanner OCR) montre l'évolutivité de l'outil.
 
-    - Nettoyage des données : traitement des phrases multilingues et suppression d'éléments spécifiques comme les furigana.
+#### C. Configuration du Fichier
 
-- Moteur de Génération Audio/Vidéo :
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/23a4e459-158e-4103-bf7d-714f93ec3149" />
 
-    - Génération TTS (Text-to-Speech) automatisée.
 
-    - Montage automatisé : insertion de silences paramétrables entre les phrases et les langues.
+Cette page est le pont entre la donnée brute et le média généré. Les choix UI ont été faits pour rassurer l'utilisateur :
 
-    - Synchronisation texte/audio pour les vidéos.
+- Un tableau de prévisualisation permet de vérifier que les données ont été correctement extraites.
 
-- Module Autoradio :
+- Les contrôles audios répondent au besoin précis de proposer des paramètres comme l'ajout de silences (et préciser leurs durées).
 
-    - Édition automatisée des balises (Tags MP3) pour l'affichage sur écran de voiture.
+#### D. Apprentissage et Révision Active
 
-- Module R&D Sommeil (TMR) :
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/d9e23153-1c56-401d-898c-919b4b64ee98" />
 
-    - Association de l'audio de jour avec des audios de nuit intégrant des sons neutres.
+- Un chronomètre visuel (anneau) impose un rythme de réflexion.
 
-    - Collecte de données via un dispositif d'analyse du sommeil.
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/0642d6f7-93c6-42ac-b967-36db7dcfc100" />
+
+- L'auto-évaluation (boutons "Vrai" / "Faux") permet de stimuler le Rappel Actif (Active Recall) et de générer la donnée nécessaire au suivi.
+
+
+C'est le cœur interactif de l'application. Pour faciliter l'adoption, l'interface imite un lecteur vidéo classique (barre de progression en bas, contrôles de lecture, réglage du volume). Un bouton de téléchargement est prévu pour l'écoute nomade.
+
+#### E. Gestion de la Bibliothèque (Mes Médias)
+
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/76f4dd70-09bd-4ab8-86b5-3cfca8c9461f" />
+
+
+L'affichage en grille avec des cartes permet de différencier rapidement les formats générés (Audio vs Vidéo) grâce à un système d'icônes. L'utilisateur garde le contrôle total sur ses créations (Modifier, Supprimer, Réviser).
+
+#### F. Suivi des Performances (Statistiques)
+
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/a7877f80-bbc3-47ac-8f5d-fba59b9f2e89" />
+
+
+La page de statistiques utilise la visualisation de données (Data-viz) pour rendre les résultats lisibles au premier coup d'œil.
+
+- Elle distingue l'effort actif (face à l'écran) de l'effort passif, justifiant l'idée que certains fichiers audios seraient utilisés pour apprendre en conduisant, d'autres en dormant.
+
+- Une liste intelligente propose des "Projets à consolider" en se basant sur le taux de rétention, guidant l'étudiant vers ses points faibles.
+
+#### G. Profil et Paramètres Globaux
+
+<img width="3730" height="auto" alt="image" src="https://github.com/user-attachments/assets/71163372-176f-4afb-8acc-67193653e00f" />
+
+
+L'espace utilisateur centralise les préférences par défaut (Type de voix, vitesse de lecture). Cela évite à l'utilisateur de devoir reconfigurer l'outil à chaque nouvelle importation d'un fichier de vocabulaire.
+
 
 ## C. Objectif / valeur ajoutée
 
