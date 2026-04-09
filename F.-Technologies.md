@@ -2,23 +2,23 @@
 
 Après avoir analysé le cahier des charges, j'ai réalisé que cette étape est cruciale. En effet, les choix technologiques que je vais faire vont directement impacter ma capacité à implémenter les fonctionnalités complexes demandées par ma cliente, notamment tout ce qui touche au traitement audio/vidéo et au parsing de fichiers Excel.
 
-L'application doit d'abord fonctionner sur PC, mais ma cliente envisage à long terme d'avoir des comptes utilisateurs et une application mobile pour écouter les pistes. Après avoir réfléchi aux différentes architectures possibles, **le format d'Application Web (SaaS)** m'apparaît comme le plus judicieux. Il permettra une utilisation immédiate sur PC via un navigateur, centralisera les calculs lourds de génération audio/vidéo sur un serveur, et servira de fondation pour une future application mobile qui se connecterait via une API.
+L'application doit d'abord fonctionner sur PC, mais j'envisage à long terme d'avoir des comptes utilisateurs et une application mobile pour écouter les pistes. Après avoir réfléchi aux différentes architectures possibles, **le format d'Application Web (SaaS)** m'apparaît comme le plus judicieux. Il permettra une utilisation immédiate sur PC via un navigateur, centralisera les calculs lourds de génération audio/vidéo sur un serveur, et servira de fondation pour une future application mobile qui se connecterait via une API.
 
 Voici les choix que j'ai retenus après avoir comparé plusieurs options.
 
-## 📱 Frontend
+##  Frontend
 
 ### Framework Principal : React.js (avec Next.js)
 
-#### 🎯 Pourquoi ce choix ?
+####  Pourquoi ce choix ?
 En me documentant sur les frameworks frontend, j'ai vite compris que pour une application avec des tableaux de bord dynamiques (gestion des fichiers, paramètres de génération, lecteur audio intégré), **React.js** s'impose comme un standard solide. Ce qui m'a particulièrement intéressé, c'est d'utiliser **Next.js** par-dessus React. Ce framework prépare le terrain pour l'avenir : il gère nativement le routage et l'authentification (indispensable pour les futurs comptes utilisateurs). J'ai aussi découvert qu'une application React peut facilement devenir une PWA (Progressive Web App) installable sur PC, voire servir de base à une future app mobile via React Native. C'est un avantage non négligeable pour la suite du projet.
 
 ### Styling : Tailwind CSS
 
-#### 🎨 Mon choix de framework CSS
+####  Mon choix de framework CSS
 Après avoir testé différentes approches, mon choix s'est porté sur **Tailwind CSS** et son approche utilitaire.
 
-#### 📊 Ce que j'ai comparé
+####  Ce que j'ai comparé
 
 | Outil | Avantages | Limites (selon mon analyse) |
 |-------|-----------|-----------------------------|
@@ -28,11 +28,11 @@ Après avoir testé différentes approches, mon choix s'est porté sur **Tailwin
 
 ---
 
-## ⚙️ Backend & Traitement de données
+##  Backend & Traitement de données
 
 ### Framework Principal : Python (avec FastAPI)
 
-#### 🎯 Pourquoi ce choix ?
+####  Pourquoi ce choix ?
 C'est la décision la plus importante de mon TFE. En listant toutes les tâches techniques demandées, je me suis rendu compte que l'application doit :
 - lire des fichiers Excel
 - appeler des API de Text-to-Speech (TTS)
@@ -45,7 +45,7 @@ Après avoir exploré les options, **Python s'impose comme le candidat idéal**.
 - **Pour les médias :** `FFmpeg-python` et `Pydub` me permettront de faire le montage audio/vidéo et l'ajout de silences automatisés.
 - **Pour l'API :** **FastAPI** est moderne, rapide, et parfait pour créer l'interface entre mon frontend React et mes scripts Python.
 
-#### 📊 Ce que j'ai comparé
+####  Ce que j'ai comparé
 
 | Outil | Avantages | Limites (selon mon analyse) |
 |-------|-----------|-----------------------------|
@@ -55,11 +55,49 @@ Après avoir exploré les options, **Python s'impose comme le candidat idéal**.
 
 ---
 
-## 🧪 Testing
+##  Base de données (Stockage & Statistiques)
+
+### Système de Gestion de Base de Données (SGBD) : PostgreSQL
+
+####  Pourquoi ce choix ?
+En réfléchissant à la structure des données que va manipuler Oboeru, j'ai réalisé qu'elles sont très structurées et interconnectées : des utilisateurs possèdent des projets (médias), qui contiennent eux-mêmes des listes de vocabulaire, lesquelles génèrent des statistiques d'apprentissage quotidiennes (le fameux suivi du "Rappel Actif" et des temps d'écoute). Pour garantir l'intégrité de tous ces liens et pouvoir faire des requêtes statistiques complexes (comme générer les graphiques du tableau de bord), une base de données relationnelle (SQL) est indispensable.
+
+Après m'être documenté, **PostgreSQL** m'apparaît comme le meilleur choix. C'est aujourd'hui le SGBD open-source le plus puissant, fiable et performant pour ce type de structure. De plus, il s'intègre parfaitement avec des ORM Python modernes comme SQLAlchemy ou SQLModel, ce qui facilitera grandement la liaison avec mon API FastAPI.
+
+#### Ce que j'ai comparé
+
+| Outil | Avantages | Limites (selon mon analyse) |
+|-------|-----------|-----------------------------|
+| **PostgreSQL (mon choix)** | Fiabilité absolue pour les données relationnelles (utilisateurs, leçons, stats). Excellente gestion des requêtes complexes nécessaires pour les graphiques du tableau de bord. | Je dois concevoir un schéma strict dès le départ (prévoir des migrations si la structure évolue). |
+| **MongoDB (NoSQL)** | Très flexible, parfait si la structure des données change constamment. Le format JSON natif est très proche du JavaScript. | Les données éducatives sont fondamentalement relationnelles. Gérer les liaisons complexes (relier une erreur à un mot, lui-même lié à un utilisateur) deviendrait vite chaotique en NoSQL. |
+| **Firebase (BaaS)** | Configuration quasi immédiate, gère l'authentification et l'hébergement en plus de la base. | Je deviendrais dépendant de l'écosystème Google (Vendor lock-in). Les requêtes statistiques complexes sont coûteuses et difficiles à réaliser. |
+
+---
+
+##  API Externes & Services Tiers
+
+### Génération Vocale (Text-to-Speech) : Google Cloud TTS & OpenAI API
+
+####  Pourquoi ce choix ?
+L'un des objectifs fondamentaux du projet est d'automatiser la génération de la voix, qui est actuellement réalisée manuellement en récupérant les audios de Google Translate. Pour obtenir un résultat professionnel qui donne envie à l'utilisateur d'écouter les pistes générées (que ce soit en voiture ou pour réviser), la qualité de la synthèse vocale est primordiale.
+
+Mon choix s'oriente vers une combinaison (ou un choix final à affiner) entre **Google Cloud TTS** et **OpenAI TTS**. Ce que j'ai compris en me renseignant : Google Cloud permet un contrôle très fin via le SSML (Speech Synthesis Markup Language) pour intégrer des pauses ou ajuster la prononciation du japonais, tandis qu'OpenAI offre un rendu vocal d'un naturel bluffant. La bonne nouvelle, c'est que les deux s'intègrent très facilement en Python, je pourrai donc les tester toutes les deux.
+
+####  Ce que j'ai comparé
+
+| Outil | Avantages | Limites (selon mon analyse) |
+|-------|-----------|-----------------------------|
+| **Google Cloud TTS (mon choix #1)** | Supporte une quantité massive de langues (dont le japonais avec différents accents). Permet d'utiliser le SSML pour contrôler précisément les silences, le rythme et l'intonation. | Les voix "Standard" font parfois un peu robotiques. Je devrai impérativement utiliser les voix "Neural2" (légèrement plus coûteuses) pour un bon résultat. |
+| **OpenAI TTS (mon choix #2)** | La qualité et le naturel des voix sont actuellement parmi les meilleurs du marché. Le rendu est extrêmement fluide et humain. | Offre moins de langues et de paramètres de customisation fine (pas de SSML natif pour insérer des silences de 3.5 secondes exactes, par exemple). |
+| **ElevenLabs** | C'est le nec plus ultra de la synthèse vocale, avec possibilité de cloner des voix ou de générer des émotions spécifiques. | Le coût de l'API est beaucoup trop élevé pour une application qui va générer de longs fichiers audios à partir de tableaux Excel. |
+
+---
+
+##  Testing
 
 ### 1. Tests unitaires — Choix : Pytest (Backend) & Jest (Frontend)
 
-#### 🎯 Pourquoi ces choix ?
+####  Pourquoi ces choix ?
 Je sais qu'il est vital de tester les fonctions critiques comme le parseur de fichiers Excel ou le calculateur de silences. Après avoir cherché, **Pytest** est clairement le standard en Python avec sa syntaxe claire. Pour le frontend, **Jest** est l'outil le plus performant pour tester les composants React.
 
 **Ce que j'ai envisagé pour le backend**
@@ -71,7 +109,7 @@ Je sais qu'il est vital de tester les fonctions critiques comme le parseur de fi
 
 ### 2. Tests d'intégration — Choix : FastAPI TestClient & SuperTest
 
-#### 🎯 Pourquoi ces choix ?
+####  Pourquoi ces choix ?
 Les tests d'intégration vont me permettre de vérifier que mon frontend communique bien avec mon backend. Par exemple : "Si j'envoie un fichier, est-ce que l'API me renvoie bien un statut 200 et lance la génération ?" Ce qui m'a séduit dans le **TestClient** de FastAPI, c'est qu'il permet de tester les routes API sans même lancer de serveur réel, ce qui rend les tests extrêmement rapides.
 
 **Ce que j'ai envisagé**
@@ -83,7 +121,7 @@ Les tests d'intégration vont me permettre de vérifier que mon frontend communi
 
 ### 3. Tests End-to-End (E2E) — Choix : Playwright
 
-#### 🎯 Pourquoi ce choix ?
+####  Pourquoi ce choix ?
 Le test E2E va me permettre de simuler le parcours complet d'un utilisateur sur son navigateur. Par exemple : se connecter, uploader un Excel, paramétrer la voix, cliquer sur Générer, et vérifier que le téléchargement démarre. En me documentant, j'ai découvert que **Playwright** (développé par Microsoft) est aujourd'hui l'outil le plus moderne et rapide pour cela.
 
 **Ce que j'ai comparé**
