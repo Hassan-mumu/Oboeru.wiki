@@ -40,7 +40,7 @@ Le cœur du projet. Cet Epic rassemble tout ce qui touche à la création techni
 
 C'est l'Epic qui correspond à ma page de "Mode Révision Active". Elle regroupe toutes les fonctionnalités qui permettent à l'étudiant d'interagir avec ses médias : le lecteur vidéo (simulé), le chronomètre pour le mode oral, la zone de saisie pour le mode écrit, et surtout la logique d'auto-évaluation avec les boutons "Vrai/Faux". Ces boutons sont essentiels, car ils vont me permettre de savoir si l'utilisateur a bien mémorisé chaque mot ou non.
 
-### Epic 5 : Suivi des Performances et Statistiques
+### [Epic 5 : Suivi des Performances et Statistiques](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:--Analytics-&-Dashboard)
 
 Celui-ci donne du sens à toutes les données que je vais collecter. L'objectif est d'analyser la mémorisation de l'utilisateur pour lui fournir des statistiques utiles. Je vais donc calculer son taux de rétention, créer des graphiques de progression (de la dataviz), et faire la différence entre le temps qu'il passe en écoute active (devant son écran) et en écoute passive (les fichiers audio générés pour la voiture ou le sommeil). C'est aussi dans cet Epic que je vais gérer la bibliothèque "Mes Médias", pour que l'utilisateur puisse trier et retrouver facilement ses leçons.
 
