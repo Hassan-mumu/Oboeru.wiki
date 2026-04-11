@@ -1,9 +1,6 @@
-# EPIC 1 : Gestion des Utilisateurs (User Management)
-
 ## **Description et Vision d'affaires**
 Cette épic constitue la fondation de l'application SaaS Oboeru. Elle gère le cycle de vie complet des comptes utilisateurs et garantit un accès sécurisé à leur espace de travail personnel. L'application reposant sur la génération de médias personnalisés et le suivi statistique sur le long terme (Active Recall), il est impératif d'isoler les données de chaque étudiant. Le processus commence lorsqu'un utilisateur crée son compte, générant ainsi sa "maison" virtuelle où seront stockés ses fichiers Excel importés, ses médias audios/vidéos générés et son historique d'apprentissage. Cet Epic garantit que chaque étudiant retrouve son tableau de bord et sa progression, peu importe l'ordinateur depuis lequel il se connecte. La gestion du profil s'étend également à la centralisation des préférences de génération globales (voix, durée des silences), permettant au système d'automatiser et d'accélérer les futures créations de leçons.
 
----
 
 ## **Fonctionnalités principales**
 * **Création et authentification sécurisée :** Inscription classique ou via Google (SSO), sécurisation des sessions (JWT) et protection des données de connexion.
@@ -11,8 +8,8 @@ Cette épic constitue la fondation de l'application SaaS Oboeru. Elle gère le c
 * **Administration du cycle de vie du compte :** Processus de récupération de mot de passe, consultation du plan d'abonnement et application du droit à l'oubli (RGPD) avec la suppression des données.
 
 
-
 ## **Enjeux Techniques et Expérience Utilisateur (UX)**
+
 * **Friction minimale :** Le processus d'intégration (Onboarding) doit être le plus rapide possible pour ne pas décourager l'utilisateur. L'implémentation d'une connexion "Single Sign-On" (SSO) via Google est un point clé pour répondre à ce besoin.
 * **Sécurité des données :** Cet Epic porte la responsabilité de la protection des données personnelles (mots de passe hachés, sécurisation des sessions via des tokens JWT - JSON Web Tokens).
 * **Personnalisation :** Les réglages par défaut de l'utilisateur (type de voix, volume, vitesse de lecture) permettront de pré-remplir automatiquement la page "Configuration" pour lui faire gagner du temps à chaque création de support.
@@ -21,6 +18,7 @@ Cette épic constitue la fondation de l'application SaaS Oboeru. Elle gère le c
 
 
 ## **Objectifs**
+
 * **Inscription classique :** Un nouvel utilisateur peut créer un compte de manière sécurisée en utilisant une adresse e-mail et un mot de passe.
 * **Authentification SSO (Google) :** Un utilisateur peut s'inscrire ou se connecter en un clic via son compte Google pour réduire la friction à l'entrée.
 * **Connexion/Déconnexion :** Tout utilisateur inscrit peut se connecter à son espace de travail et s'en déconnecter de manière sécurisée, protégeant ainsi ses données sur des appareils partagés.
@@ -33,6 +31,7 @@ Cette épic constitue la fondation de l'application SaaS Oboeru. Elle gère le c
 
 
 ## **Liste des User Stories (US)**
+
 * **US-101 (Inscription classique) :** En tant que nouvel utilisateur, je veux pouvoir créer un compte avec mon adresse e-mail et un mot de passe sécurisé afin d'accéder à l'application.
 * **US-102 (Connexion classique) :** En tant qu'utilisateur existant, je veux pouvoir me connecter avec mon e-mail et mon mot de passe afin de retrouver mon espace personnel.
 * **US-103 (Authentification SSO) :** En tant qu'utilisateur, je veux pouvoir m'inscrire et me connecter en un clic via mon compte Google afin de gagner du temps.
