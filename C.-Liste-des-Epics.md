@@ -44,7 +44,7 @@ C'est l'Epic qui correspond à ma page de "Mode Révision Active". Elle regroupe
 
 Celui-ci donne du sens à toutes les données que je vais collecter. L'objectif est d'analyser la mémorisation de l'utilisateur pour lui fournir des statistiques utiles. Je vais donc calculer son taux de rétention, créer des graphiques de progression (de la dataviz), et faire la différence entre le temps qu'il passe en écoute active (devant son écran) et en écoute passive (les fichiers audio générés pour la voiture ou le sommeil). C'est aussi dans cet Epic que je vais gérer la bibliothèque "Mes Médias", pour que l'utilisateur puisse trier et retrouver facilement ses leçons.
 
-### Epic 6 : Fonctionnalités Avancées et Expérimentales
+### [Epic 6 : Fonctionnalités Avancées et Expérimentales](https://github.com/Hassan-mumu/Oboeru/wiki/Epic-6-:-Fonctionnalit%C3%A9s-Avanc%C3%A9es-et-Exp%C3%A9rimentales)
 
 J'ai prévu celui-ci pour les fonctionnalités "bonus" ou futures. Montrant que j'ai pensé à l'évolution du projet, sans que ce soit indispensable pour la version de base. Ici, je vais rassembler tout ce qui touche à la "réactivation ciblée de la mémoire" (TMR) avec l'ajout de sons neutres pour la nuit, l'analyse du sommeil via un dispositif externe, ou encore l'importation de sources alternatives comme des paquets Anki ou la reconnaissance d'images (OCR) sur des livres scannés.
 
