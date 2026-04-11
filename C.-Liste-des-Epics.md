@@ -7,7 +7,7 @@
 
 C'est le socle invisible. L'utilisateur ne le verra jamais, mais sans lui, rien ne fonctionne. Contrairement aux autres Epics, celui-là ne livre aucune fonctionnalité directe : il pose juste l'infrastructure de base (initialisation de Next.js et FastAPI, environnements virtuels, Docker pour la base de données), les règles de sécurité (gestion des clés API, CORS), et une pipeline CI/CD pour automatiser les tests. C'est la fondation sur laquelle tout le reste viendra s'appuyer.
 
-### Epic 1 : Gestion des Utilisateurs et Sécurité
+### [Epic 1 : Gestion des Utilisateurs et Sécurité](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:-User-Management)
 
 Regroupe tout ce qui touche à l'identité de l'utilisateur et à la protection de ses données. Concrètement, ça inclut la création de compte, la connexion (classique ou via Google), et la page de profil. C'est aussi dans cet Epic que je vais gérer la sauvegarde des préférences globales – par exemple, quel type de voix l'utilisateur préfère ou à quelle vitesse il veut écouter par défaut. L'idée, c'est qu'il n'ait pas à tout reconfigurer à chaque fois qu'il revient.
 
