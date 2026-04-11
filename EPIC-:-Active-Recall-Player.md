@@ -1,3 +1,6 @@
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
 ## **Description et Vision d'affaires**
 Cette épic est le point d'orgue pédagogique de l'application Oboeru. Alors que les Epics précédents préparent le terrain (ingestion et génération), c'est ici que l'apprentissage réel a lieu. Cette section transforme un simple fichier multimédia passif en un véritable outil de "Rappel Actif" (Active Recall). L'objectif est de forcer l'étudiant à stimuler sa mémoire en lui posant le défi de trouver la traduction *avant* que l'application ne la donne. En associant un lecteur vidéo (ou audio) simulé, une gestion du temps stressante mais stimulante (chronomètre), et un système d'auto-évaluation binaire (Vrai/Faux), cet Epic récolte la donnée la plus précieuse de l'application : le niveau réel de mémorisation de l'utilisateur mot par mot.
 
@@ -30,3 +33,7 @@ Cette épic est le point d'orgue pédagogique de l'application Oboeru. Alors que
 * **US-403 (Saisie textuelle / Mode Écrit) :** En tant qu'**Apprenant Connecté**, je veux pouvoir taper la traduction dans une zone de texte dédiée pendant le chronomètre, afin de m'entraîner à orthographier correctement les mots difficiles.
 * **US-404 (Auto-évaluation Vrai/Faux) :** En tant qu'**Apprenant Connecté**, je veux pouvoir déclarer honnêtement si j'avais la bonne réponse ou non via des boutons "Vrai" ou "Faux", afin de mesurer la qualité de ma mémorisation.
 * **US-405 (Sauvegarde de la progression) :** En tant qu'**Apprenant Connecté**, je veux que mes réussites et mes erreurs soient sauvegardées lorsque je quitte la session, afin que mon tableau de bord reflète fidèlement mes progrès.
+
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
