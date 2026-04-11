@@ -1,7 +1,6 @@
 ## **Description et Vision d'affaires**
 Cette épic constitue le socle invisible de l'application Oboeru. L'utilisateur final ne la verra jamais, mais sans elle, aucune fonctionnalité ne peut exister de manière sécurisée et pérenne. Contrairement aux autres Epics, celui-ci ne livre pas de valeur métier directe sur l'interface : il pose l'infrastructure logicielle complète (initialisation des frameworks Next.js et FastAPI), configure les environnements virtuels, et prépare la base de données via la conteneurisation (Docker). Il intègre également la philosophie du "Security by Design" en instaurant dès le premier jour les règles de sécurité strictes (gestion des clés API, règles CORS) et pose les rails de l'intégration continue (CI/CD) pour automatiser le lancement des futurs tests. C'est la fondation robuste sur laquelle tout le reste du TFE viendra s'appuyer.
 
----
 
 ## **Fonctionnalités principales (Architecturales)**
 * **Initialisation de la Stack Technique :** Création des dépôts (repositories), configuration initiale du framework Frontend (Next.js/React) et du framework Backend (FastAPI/Python).
