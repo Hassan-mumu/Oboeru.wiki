@@ -6,7 +6,7 @@
 
   * [1. Description du client](https://github.com/Hassan-mumu/Oboeru/wiki/A.-Client)
   * [2. Description du projet](https://github.com/Hassan-mumu/Oboeru/wiki/B.-Projet)
-  * [3. Liste des EPICS](https://github.com/toruke/Gentlebaby3000/wiki/C.-Backlog#b-liste-des-epic)
+  * [3. Liste des EPICS](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
   * [4. Intégration](https://github.com/toruke/Gentlebaby3000/wiki/D.-Intégration)
   * [5. Sprints](https://github.com/toruke/Gentlebaby3000/wiki/E.-Sprints)
   * [6. Technologies utilisés](https://github.com/Hassan-mumu/Oboeru/wiki/F.-Technologies)
