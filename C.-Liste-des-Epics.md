@@ -1,6 +1,23 @@
 # 3. Backlog
 ## A. Types d'utilisateurs/Personas
 
+###  1. Le Visiteur (Non connecté)
+* **Qui est-il ?** Un étudiant ou curieux qui découvre l'application ou qui a un besoin ponctuel.
+* **Son but :** Générer rapidement un fichier audio ou vidéo à partir de sa propre liste de vocabulaire pour l'écouter plus tard.
+* **Ses accès :** Il peut importer un Excel, configurer ses silences, générer le fichier et le télécharger sur son PC. 
+* **Ses limites :** Une fois la page fermée, son fichier est perdu (pas de sauvegarde). Il n'a pas accès à la révision interactive ni aux statistiques.
+
+### 2. L'Apprenant (Utilisateur Inscrit)
+* **Qui est-il ?** L'utilisateur principal, engagé dans un processus d'apprentissage sur le long terme.
+* **Son but :** Optimiser sa mémorisation et centraliser tous ses supports de révision au même endroit.
+* **Ses accès :** Il possède toutes les capacités du Visiteur, **plus** la sauvegarde de ses générations dans sa bibliothèque ("Mes Médias"), l'accès au lecteur de révision interactive (Active Recall), et le suivi de sa progression via le tableau de bord des statistiques.
+
+### 3. L'Administrateur (Gestionnaire de la plateforme)
+* **Qui est-il ?** Toi, en tant que créateur et mainteneur du projet.
+* **Son but :** Garantir que le SaaS tourne correctement.
+* **Ses accès :** Gérer les comptes utilisateurs (suppressions, support), surveiller la consommation des API (Text-to-Speech) pour contrôler les coûts, et assurer la maintenance technique.
+
+
 ## B. Liste des Epics
 
 ### Epic 0 : Fondations Techniques & DevOps (Architecture globale)
@@ -43,7 +60,6 @@ J'ai prévu celui-ci pour les fonctionnalités "bonus" ou futures. Montrant que 
 
 #### Description
 [Description claire et complète de la User Story]  
-
 
 #### Critères d’acceptation (Définition of Done) idéalement sous forme de scénarios
 
