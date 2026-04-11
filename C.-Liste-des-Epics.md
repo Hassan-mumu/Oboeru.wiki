@@ -11,7 +11,7 @@ C'est le socle invisible. L'utilisateur ne le verra jamais, mais sans lui, rien 
 
 Regroupe tout ce qui touche à l'identité de l'utilisateur et à la protection de ses données. Concrètement, ça inclut la création de compte, la connexion (classique ou via Google), et la page de profil. C'est aussi dans cet Epic que je vais gérer la sauvegarde des préférences globales – par exemple, quel type de voix l'utilisateur préfère ou à quelle vitesse il veut écouter par défaut. L'idée, c'est qu'il n'ait pas à tout reconfigurer à chaque fois qu'il revient.
 
-### Epic 2 : Ingestion et Préparation des Données
+### [Epic 2 : Ingestion et Préparation des Données](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:-Data-Parsing)
 
 C'est la toute première étape du parcours utilisateur : récupérer la matière brute et la rendre compréhensible par l'application. L'utilisateur doit pouvoir fournir ses données sous forme de texte, typiquement via un fichier Excel. Dans cet Epic, je vais donc m'occuper du système de "Drag & Drop" (glisser-déposer), de la lecture du fichier Excel par le backend avec Pandas, de l'identification des colonnes (langue source, traduction...), et enfin de l'affichage d'un tableau de prévisualisation. Comme ça, l'utilisateur peut vérifier lui-même que tout a bien été interprété avant de continuer.
 
