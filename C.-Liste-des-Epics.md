@@ -1,0 +1,57 @@
+# 3. Backlog
+## A. Types d'utilisateurs/Personas
+
+## B. Liste des Epics
+
+### Epic 0 : Fondations Techniques & DevOps (Architecture globale)
+
+C'est le socle invisible. L'utilisateur ne le verra jamais, mais sans lui, rien ne fonctionne. Contrairement aux autres Epics, celui-là ne livre aucune fonctionnalité directe : il pose juste l'infrastructure de base (initialisation de Next.js et FastAPI, environnements virtuels, Docker pour la base de données), les règles de sécurité (gestion des clés API, CORS), et une pipeline CI/CD pour automatiser les tests. C'est la fondation sur laquelle tout le reste viendra s'appuyer.
+
+### Epic 1 : Gestion des Utilisateurs et Sécurité
+
+Regroupe tout ce qui touche à l'identité de l'utilisateur et à la protection de ses données. Concrètement, ça inclut la création de compte, la connexion (classique ou via Google), et la page de profil. C'est aussi dans cet Epic que je vais gérer la sauvegarde des préférences globales – par exemple, quel type de voix l'utilisateur préfère ou à quelle vitesse il veut écouter par défaut. L'idée, c'est qu'il n'ait pas à tout reconfigurer à chaque fois qu'il revient.
+
+### Epic 2 : Ingestion et Préparation des Données
+
+C'est la toute première étape du parcours utilisateur : récupérer la matière brute et la rendre compréhensible par l'application. L'utilisateur doit pouvoir fournir ses données sous forme de texte, typiquement via un fichier Excel. Dans cet Epic, je vais donc m'occuper du système de "Drag & Drop" (glisser-déposer), de la lecture du fichier Excel par le backend avec Pandas, de l'identification des colonnes (langue source, traduction...), et enfin de l'affichage d'un tableau de prévisualisation. Comme ça, l'utilisateur peut vérifier lui-même que tout a bien été interprété avant de continuer.
+
+### Epic 3 : Moteur de Génération Audio & Vidéo
+
+Le cœur du projet. Cet Epic rassemble tout ce qui touche à la création technique des supports d'apprentissage : les appels aux API de synthèse vocale (Text-to-Speech), l'assemblage des différentes pistes audio, et l'ajout de paramètres importants comme l'insertion de silences réglables entre la phrase en français et celle en japonais. Je vais aussi m'occuper ici de l'édition des Tags MP3, histoire que tout s'affiche correctement sur l'écran d'une autoradio, et potentiellement de la génération de la version vidéo avec les phrases qui s'affichent à l'écran au bon moment.
+
+### Epic 4 : Espace d'Apprentissage Interactif
+
+C'est l'Epic qui correspond à ma page de "Mode Révision Active". Elle regroupe toutes les fonctionnalités qui permettent à l'étudiant d'interagir avec ses médias : le lecteur vidéo (simulé), le chronomètre pour le mode oral, la zone de saisie pour le mode écrit, et surtout la logique d'auto-évaluation avec les boutons "Vrai/Faux". Ces boutons sont essentiels, car ils vont me permettre de savoir si l'utilisateur a bien mémorisé chaque mot ou non.
+
+### Epic 5 : Suivi des Performances et Statistiques
+
+Celui-ci donne du sens à toutes les données que je vais collecter. L'objectif est d'analyser la mémorisation de l'utilisateur pour lui fournir des statistiques utiles. Je vais donc calculer son taux de rétention, créer des graphiques de progression (de la dataviz), et faire la différence entre le temps qu'il passe en écoute active (devant son écran) et en écoute passive (les fichiers audio générés pour la voiture ou le sommeil). C'est aussi dans cet Epic que je vais gérer la bibliothèque "Mes Médias", pour que l'utilisateur puisse trier et retrouver facilement ses leçons.
+
+### Epic 6 : Fonctionnalités Avancées et Expérimentales
+
+J'ai prévu celui-ci pour les fonctionnalités "bonus" ou futures. Montrant que j'ai pensé à l'évolution du projet, sans que ce soit indispensable pour la version de base. Ici, je vais rassembler tout ce qui touche à la "réactivation ciblée de la mémoire" (TMR) avec l'ajout de sons neutres pour la nuit, l'analyse du sommeil via un dispositif externe, ou encore l'importation de sources alternatives comme des paquets Anki ou la reconnaissance d'images (OCR) sur des livres scannés.
+
+## C. User Stories (ordonnées par priorité)
+
+### Modèle de User Story (US)
+
+#### Informations générales
+- **Code unique :** US-XXX  
+- **Titre :** [Titre clair et complet]  
+- **Epic associé :** [Nom de l’Epic]  
+- **Valeur pour le client :** [Estimation de la valeur business]  
+
+#### Description
+[Description claire et complète de la User Story]  
+
+
+#### Critères d’acceptation (Définition of Done) idéalement sous forme de scénarios
+
+#### Préparation avant Sprint Planning
+#### Analyse technique
+- [Liste et analyse de ce qui est nécessaire pour bien réaliser la US]  
+
+#### Décomposition en sous-tâches
+
+#### Pendant Sprint Planning
+- **Estimation de la complexité :** [Nombre de points ou heures]  
