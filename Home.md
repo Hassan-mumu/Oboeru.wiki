@@ -15,8 +15,8 @@ Contrairement aux contenus génériques trouvés en ligne, l'outil a pour but de
 ##  Cas d'Usage & Optimisation du Temps
 
 Ces supports s'adressent en priorité aux personnes souhaitant optimiser leur temps, notamment lors de périodes habituellement inexploitées :
-* ** En conduisant :** Un dispositif particulièrement utile pour les personnes effectuant de nombreux déplacements et souhaitant rentabiliser ce temps.
-* ** En dormant :** Création de contenus adaptés pour la consolidation et la réactivation de la mémoire durant les phases de sommeil.
+* **En conduisant :** Un dispositif particulièrement utile pour les personnes effectuant de nombreux déplacements et souhaitant rentabiliser ce temps.
+* **En dormant :** Création de contenus adaptés pour la consolidation et la réactivation de la mémoire durant les phases de sommeil. (piste à étudier)
 
 ##  Domaines d'Application
 
