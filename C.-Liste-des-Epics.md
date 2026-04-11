@@ -36,7 +36,7 @@ C'est la toute première étape du parcours utilisateur : récupérer la matièr
 
 Le cœur du projet. Cet Epic rassemble tout ce qui touche à la création technique des supports d'apprentissage : les appels aux API de synthèse vocale (Text-to-Speech), l'assemblage des différentes pistes audio, et l'ajout de paramètres importants comme l'insertion de silences réglables entre la phrase en français et celle en japonais. Je vais aussi m'occuper ici de l'édition des Tags MP3, histoire que tout s'affiche correctement sur l'écran d'une autoradio, et potentiellement de la génération de la version vidéo avec les phrases qui s'affichent à l'écran au bon moment.
 
-### [Epic 4 : Espace d'Apprentissage Interactif](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:-Active-Recall-Player)
+### [Epic 4 : Espace d'Apprentissage Interactif](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-4-:-Espace-d'Apprentissage-Interactif)
 
 C'est l'Epic qui correspond à ma page de "Mode Révision Active". Elle regroupe toutes les fonctionnalités qui permettent à l'étudiant d'interagir avec ses médias : le lecteur vidéo (simulé), le chronomètre pour le mode oral, la zone de saisie pour le mode écrit, et surtout la logique d'auto-évaluation avec les boutons "Vrai/Faux". Ces boutons sont essentiels, car ils vont me permettre de savoir si l'utilisateur a bien mémorisé chaque mot ou non.
 
