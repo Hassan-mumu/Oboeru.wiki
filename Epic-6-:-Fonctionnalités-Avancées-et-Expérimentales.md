@@ -1,3 +1,7 @@
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
+
 ## **Description et Vision d'affaires**
 Cette épic représente la vision à long terme et l'avenir de l'application Oboeru. Conçue pour aller au-delà du MVP (Minimum Viable Product - Produit Minimum Viable), elle regroupe les fonctionnalités "bonus" et expérimentales. L'objectif est de pousser l'application aux frontières des neurosciences cognitives en explorant la "Réactivation Ciblée de la Mémoire" (TMR - Targeted Memory Reactivation) pendant le sommeil, et d'élargir drastiquement les capacités d'importation de la matière. Bien que non indispensables pour la version de base, ces fonctionnalités prouvent que l'architecture logicielle a été pensée pour être évolutive (Scalable). C'est le laboratoire d'innovation du projet.
 
@@ -28,3 +32,7 @@ Cette épic représente la vision à long terme et l'avenir de l'application Obo
 * **US-602 (Importation Anki) :** En tant qu'**Apprenant Connecté**, je veux pouvoir importer mes paquets de révision Anki existants, afin de ne pas perdre le travail que j'ai déjà accumulé sur d'autres plateformes.
 * **US-603 (Génération Audio TMR) :** En tant qu'**Apprenant Connecté**, je veux pouvoir générer une piste audio de nuit incluant des indices sonores (sons neutres), afin d'expérimenter la réactivation ciblée de la mémoire pendant mon sommeil.
 * **US-604 (Connexion Dispositif Sommeil) :** En tant qu'**Apprenant Connecté**, je veux pouvoir connecter mon application à mon tracker de sommeil externe, afin d'analyser si mes nuits impactent positivement mon taux de rétention
+
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
