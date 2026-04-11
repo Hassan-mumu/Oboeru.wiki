@@ -1,4 +1,4 @@
-# EPIC 1 : Gestion du Compte et des Préférences Utilisateur (User Management)
+# EPIC 1 : Gestion des Utilisateurs (User Management)
 
 ## **Description et Vision d'affaires**
 Cette épic constitue la fondation de l'application SaaS Oboeru. Elle gère le cycle de vie complet des comptes utilisateurs et garantit un accès sécurisé à leur espace de travail personnel. L'application reposant sur la génération de médias personnalisés et le suivi statistique sur le long terme (Active Recall), il est impératif d'isoler les données de chaque étudiant. Le processus commence lorsqu'un utilisateur crée son compte, générant ainsi sa "maison" virtuelle où seront stockés ses fichiers Excel importés, ses médias audios/vidéos générés et son historique d'apprentissage. Cet Epic garantit que chaque étudiant retrouve son tableau de bord et sa progression, peu importe l'ordinateur depuis lequel il se connecte. La gestion du profil s'étend également à la centralisation des préférences de génération globales (voix, durée des silences), permettant au système d'automatiser et d'accélérer les futures créations de leçons.
