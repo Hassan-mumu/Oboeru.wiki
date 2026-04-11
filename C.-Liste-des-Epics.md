@@ -32,7 +32,7 @@ Regroupe tout ce qui touche à l'identité de l'utilisateur et à la protection 
 
 C'est la toute première étape du parcours utilisateur : récupérer la matière brute et la rendre compréhensible par l'application. L'utilisateur doit pouvoir fournir ses données sous forme de texte, typiquement via un fichier Excel. Dans cet Epic, je vais donc m'occuper du système de "Drag & Drop" (glisser-déposer), de la lecture du fichier Excel par le backend avec Pandas, de l'identification des colonnes (langue source, traduction...), et enfin de l'affichage d'un tableau de prévisualisation. Comme ça, l'utilisateur peut vérifier lui-même que tout a bien été interprété avant de continuer.
 
-### [Epic 3 : Moteur de Génération Audio & Vidéo](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:-Media-Generating-Engine)
+### [Epic 3 : Moteur de Génération Audio & Vidéo](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-3-:-Moteur-de-G%C3%A9n%C3%A9ration-Audio-et-Vid%C3%A9o)
 
 Le cœur du projet. Cet Epic rassemble tout ce qui touche à la création technique des supports d'apprentissage : les appels aux API de synthèse vocale (Text-to-Speech), l'assemblage des différentes pistes audio, et l'ajout de paramètres importants comme l'insertion de silences réglables entre la phrase en français et celle en japonais. Je vais aussi m'occuper ici de l'édition des Tags MP3, histoire que tout s'affiche correctement sur l'écran d'une autoradio, et potentiellement de la génération de la version vidéo avec les phrases qui s'affichent à l'écran au bon moment.
 
