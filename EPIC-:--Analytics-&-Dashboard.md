@@ -1,3 +1,6 @@
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
 ## **Description et Vision d'affaires**
 Cette épic donne tout son sens aux données collectées lors des sessions de révision. L'objectif est d'analyser la mémorisation de l'utilisateur pour lui fournir des indicateurs d'apprentissage utiles et actionnables. Oboeru ne se contente pas de générer des audios : c'est un véritable compagnon d'étude. En calculant le taux de rétention, en générant des graphiques de progression (Data-viz), et en faisant la distinction cruciale entre le temps passé en écoute active (devant l'écran) et en écoute passive (fichiers audio utilisés pour la voiture ou le sommeil), l'application permet à l'étudiant de visualiser le fruit de ses efforts. C'est également dans cet Epic que l'on gère l'espace "Mes Médias", qui agit comme la bibliothèque personnelle de l'utilisateur, où il peut retrouver, trier et lancer ses leçons à tout moment.
 
@@ -31,3 +34,7 @@ Cette épic donne tout son sens aux données collectées lors des sessions de r�
 * **US-504 (Analyse Actif vs Passif) :** En tant qu'**Apprenant Connecté**, je veux que mes statistiques différencient clairement le temps passé devant l'écran (Révision active) du temps d'écoute (Passif), afin de mieux jauger mon effort réel.
 * **US-505 (Taux de rétention global) :** En tant qu'**Apprenant Connecté**, je veux connaître mon pourcentage de "Mots Maîtrisés" par rapport aux erreurs, afin de savoir si ma méthode de travail actuelle est efficace.
 * **US-506 (Suggestions de révision) :** En tant qu'**Apprenant Connecté**, je veux que l'application me liste automatiquement les "Projets à consolider" (ceux où j'ai fait le plus d'erreurs), afin de cibler mes révisions intelligemment sans devoir chercher.
+
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
