@@ -1,3 +1,6 @@
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
 ## **Description et Vision d'affaires**
 Cette épic constitue le socle invisible de l'application Oboeru. L'utilisateur final ne la verra jamais, mais sans elle, aucune fonctionnalité ne peut exister de manière sécurisée et pérenne. Contrairement aux autres Epics, celui-ci ne livre pas de valeur métier directe sur l'interface : il pose l'infrastructure logicielle complète (initialisation des frameworks Next.js et FastAPI), configure les environnements virtuels, et prépare la base de données via la conteneurisation (Docker). Il intègre également la philosophie du "Security by Design" en instaurant dès le premier jour les règles de sécurité strictes (gestion des clés API, règles CORS) et pose les rails de l'intégration continue (CI/CD) pour automatiser le lancement des futurs tests. C'est la fondation robuste sur laquelle tout le reste du TFE viendra s'appuyer.
 
@@ -30,3 +33,7 @@ Cette épic constitue le socle invisible de l'application Oboeru. L'utilisateur 
 * **TT-003 (Variables d'environnement) :** En tant qu'**Administrateur**, je veux implémenter la gestion des fichiers `.env` ignorés par Git (`.gitignore`), afin de sécuriser mes futures clés d'API externes et mots de passe.
 * **TT-004 (Configuration réseau / CORS) :** En tant qu'**Administrateur**, je veux configurer les politiques CORS sur mon serveur FastAPI, afin que mon interface Next.js soit autorisée à lui envoyer des données.
 * **TT-005 (Pipeline d'intégration CI/CD) :** En tant qu'**Administrateur**, je veux créer un fichier de configuration GitHub Actions de base, afin que mes futurs tests unitaires (Pytest/Jest) se lancent automatiquement à chaque *commit*.
+
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+
+---
