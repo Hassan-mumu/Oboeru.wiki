@@ -13,7 +13,7 @@
 * **Ses accès :** Il possède toutes les capacités du Visiteur, **plus** la sauvegarde de ses générations dans sa bibliothèque ("Mes Médias"), l'accès au lecteur de révision interactive (Active Recall), et le suivi de sa progression via le tableau de bord des statistiques.
 
 ### 3. L'Administrateur (Gestionnaire de la plateforme)
-* **Qui est-il ?** Toi, en tant que créateur et mainteneur du projet.
+* **Qui est-il ?** moi, en tant que créateur et mainteneur du projet.
 * **Son but :** Garantir que le SaaS tourne correctement.
 * **Ses accès :** Gérer les comptes utilisateurs (suppressions, support), surveiller la consommation des API (Text-to-Speech) pour contrôler les coûts, et assurer la maintenance technique.
 
