@@ -1,4 +1,4 @@
-### [0. Home](https://github.com/Hassan-mumu/Oboeru/wiki)
+### [0. Acceuil](https://github.com/Hassan-mumu/Oboeru/wiki)
 
 <details>
   <summary><b>📚 Chapitres du Projet</b></summary>
