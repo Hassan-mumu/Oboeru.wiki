@@ -20,7 +20,7 @@
 
 ## B. Liste des Epics
 
-### Epic 0 : Fondations Techniques & DevOps (Architecture globale)
+### [Epic 0 : Fondations Techniques & DevOps (Architecture globale)](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-:-Architecture-globale)
 
 C'est le socle invisible. L'utilisateur ne le verra jamais, mais sans lui, rien ne fonctionne. Contrairement aux autres Epics, celui-là ne livre aucune fonctionnalité directe : il pose juste l'infrastructure de base (initialisation de Next.js et FastAPI, environnements virtuels, Docker pour la base de données), les règles de sécurité (gestion des clés API, CORS), et une pipeline CI/CD pour automatiser les tests. C'est la fondation sur laquelle tout le reste viendra s'appuyer.
 
