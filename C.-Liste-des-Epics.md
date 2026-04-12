@@ -71,3 +71,47 @@ J'ai prévu celui-ci pour les fonctionnalités "bonus" ou futures. Montrant que 
 
 #### Pendant Sprint Planning
 - **Estimation de la complexité :** [Nombre de points ou heures]  
+
+
+---
+
+* **TT-001 (Initialisation des dépôts) :** En tant qu'**Administrateur**, je veux initialiser les projets Next.js et FastAPI avec Git, afin de versionner mon code et d'avoir ma structure de base.
+* **TT-003 (Variables d'environnement) :** En tant qu'**Administrateur**, je veux implémenter la gestion des fichiers `.env` ignorés par Git (`.gitignore`), afin de sécuriser mes futures clés d'API externes et mots de passe.
+* **US-202 (Lecture et extraction automatique) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux que le contenu de mon document soit extrait instantanément, afin que je puisse passer à l'étape de configuration sans attendre de longs temps de chargement.
+* **US-301 (Conversion Text-to-Speech) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux que mes textes importés soient convertis en voix naturelles via une API, afin d'obtenir un support de prononciation de haute qualité.
+* **US-302 (Gestion dynamique des silences) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux pouvoir définir la durée des silences (en secondes) insérés entre les mots, afin d'avoir suffisamment de temps pour réfléchir à la traduction pendant que je conduis.
+* **US-303 (Assemblage et Exportation Audio) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux obtenir un fichier MP3 unique qui compile toutes mes phrases et mes silences, afin de pouvoir l'écouter en continu.
+* **US-304 (Édition des Tags MP3) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux que le fichier généré contienne les bonnes métadonnées (titre de la leçon), afin qu'il s'affiche correctement sur l'écran de mon autoradio ou de mon téléphone.
+* **TT-004 (Configuration réseau / CORS) :** En tant qu'**Administrateur**, je veux configurer les politiques CORS sur mon serveur FastAPI, afin que mon interface Next.js soit autorisée à lui envoyer des données.
+* **US-201 (Interface d'importation / Drag & Drop) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux pouvoir glisser-déposer mon fichier Excel dans une zone dédiée afin de l'importer facilement dans l'application.
+* **US-203 (Identification et Mapping des colonnes) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux pouvoir vérifier et sélectionner manuellement quelle colonne contient la langue source et laquelle contient la traduction, afin d'éviter une inversion dans mes fichiers audios.
+* **US-204 (Prévisualisation des données) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux voir un tableau récapitulatif listant mes mots importés, afin de m'assurer que l'extraction s'est bien déroulée avant de lancer la génération.
+* **US-205 (Gestion des erreurs d'importation) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux recevoir un message d'erreur clair si j'importe un fichier non supporté ou corrompu, afin de comprendre pourquoi l'importation a échoué et de pouvoir corriger mon fichier.
+* **US-306 (Indicateur de chargement / UX) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux voir une barre de progression pendant la création de mon fichier, afin d'être rassuré sur le fait que l'application traite ma demande.
+* **TT-002 (Conteneurisation Base de Données) :** En tant qu'**Administrateur**, je veux configurer un fichier `docker-compose.yml` pour PostgreSQL, afin d'avoir une base de données de développement isolée et facile à lancer.
+* **US-101 (Inscription classique) :** En tant qu'**Utilisateur Visiteur**, je veux pouvoir créer un compte avec mon adresse e-mail et un mot de passe sécurisé afin d'accéder à l'application et sauvegarder mes futures données.
+* **US-102 (Connexion classique) :** En tant qu'**Apprenant Connecté**, je veux pouvoir me connecter avec mon e-mail et mon mot de passe afin de retrouver mon espace personnel.
+* **US-104 (Déconnexion sécurisée) :** En tant qu'**Apprenant Connecté**, je veux pouvoir me déconnecter de ma session afin de protéger mes données si j'utilise un ordinateur public.
+* **US-106 (Gestion des informations du profil) :** En tant qu'**Apprenant Connecté**, je veux pouvoir consulter et modifier mes informations personnelles (Nom complet, e-mail) depuis ma page profil afin de les maintenir à jour.
+* **US-107 (Configuration des préférences globales) :** En tant qu'**Apprenant Connecté**, je veux pouvoir définir mes réglages de génération par défaut dans mon profil afin qu'ils soient appliqués automatiquement à mes futurs projets.
+* **US-501 (Bibliothèque "Mes Médias") :** En tant qu'**Apprenant Connecté**, je veux voir tous mes projets générés sous forme de cartes dans un espace dédié, afin de pouvoir les retrouver facilement.
+* **US-502 (Recherche et Tri) :** En tant qu'**Apprenant Connecté**, je veux pouvoir utiliser une barre de recherche et des filtres (par date, par format), afin de naviguer rapidement dans ma vaste bibliothèque de leçons.
+* **US-401 (Lecteur interactif) :** En tant qu'**Apprenant Connecté**, je veux utiliser un lecteur intégré avec des contrôles familiers (Play, Pause, Skip), afin de naviguer confortablement dans ma leçon de vocabulaire.
+* **US-402 (Chronomètre visuel) :** En tant qu'**Apprenant Connecté**, je veux voir un compte à rebours s'animer pendant les secondes de silence audio, afin d'être stimulé et de trouver la traduction avant la fin du temps.
+* **US-404 (Auto-évaluation Vrai/Faux) :** En tant qu'**Apprenant Connecté**, je veux pouvoir déclarer honnêtement si j'avais la bonne réponse ou non via des boutons "Vrai" ou "Faux", afin de mesurer la qualité de ma mémorisation.
+* **US-405 (Sauvegarde de la progression) :** En tant qu'**Apprenant Connecté**, je veux que mes réussites et mes erreurs soient sauvegardées lorsque je quitte la session, afin que mon tableau de bord reflète fidèlement mes progrès.
+* **US-403 (Saisie textuelle / Mode Écrit) :** En tant qu'**Apprenant Connecté**, je veux pouvoir taper la traduction dans une zone de texte dédiée pendant le chronomètre, afin de m'entraîner à orthographier correctement les mots difficiles.
+* **US-503 (Tableau de bord de progression) :** En tant qu'**Apprenant Connecté**, je veux visualiser un graphique de mon activité d'apprentissage sur les 7 derniers jours, afin de rester motivé et de constater ma régularité.
+* **US-505 (Taux de rétention global) :** En tant qu'**Apprenant Connecté**, je veux connaître mon pourcentage de "Mots Maîtrisés" par rapport aux erreurs, afin de savoir si ma méthode de travail actuelle est efficace.
+* **US-504 (Analyse Actif vs Passif) :** En tant qu'**Apprenant Connecté**, je veux que mes statistiques différencient clairement le temps passé devant l'écran (Révision active) du temps d'écoute (Passif), afin de mieux jauger mon effort réel.
+* **US-506 (Suggestions de révision) :** En tant qu'**Apprenant Connecté**, je veux que l'application me liste automatiquement les "Projets à consolider" (ceux où j'ai fait le plus d'erreurs), afin de cibler mes révisions intelligemment sans devoir chercher.
+* **TT-005 (Pipeline d'intégration CI/CD) :** En tant qu'**Administrateur**, je veux créer un fichier de configuration GitHub Actions de base, afin que mes futurs tests unitaires (Pytest/Jest) se lancent automatiquement à chaque *commit*.
+* **US-103 (Authentification SSO) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux pouvoir m'inscrire ou me connecter en un clic via mon compte Google afin de gagner du temps.
+* **US-105 (Récupération de compte) :** En tant qu'**Apprenant Connecté** ayant oublié mon mot de passe, je veux pouvoir recevoir un lien sécurisé par e-mail afin de le réinitialiser.
+* **US-108 (Gestion de l'abonnement / Type de compte) :** En tant qu'**Apprenant Connecté**, je veux pouvoir visualiser mon type de plan actuel (ex: Plan Étudiant) depuis mon profil.
+* **US-109 (Suppression définitive du compte) :** En tant qu'**Apprenant Connecté**, je veux pouvoir supprimer définitivement mon compte et toutes les données et médias qui y sont associés afin de protéger ma vie privée.
+* **US-305 (Génération Vidéo / MP4) :** En tant qu'**Apprenant Connecté**, je veux pouvoir opter pour la génération d'une vidéo synchronisée avec le texte, afin de stimuler ma mémoire visuelle en plus de mon écoute.
+* **US-601 (Importation OCR) :** En tant qu'**Apprenant Connecté**, je veux pouvoir scanner une photo d'une page de mon manuel de vocabulaire, afin d'éviter de devoir retaper tous les mots à la main dans un Excel.
+* **US-602 (Importation Anki) :** En tant qu'**Apprenant Connecté**, je veux pouvoir importer mes paquets de révision Anki existants, afin de ne pas perdre le travail que j'ai déjà accumulé sur d'autres plateformes.
+* **US-603 (Génération Audio TMR) :** En tant qu'**Apprenant Connecté**, je veux pouvoir générer une piste audio de nuit incluant des indices sonores (sons neutres), afin d'expérimenter la réactivation ciblée de la mémoire pendant mon sommeil.
+* **US-604 (Connexion Dispositif Sommeil) :** En tant qu'**Apprenant Connecté**, je veux pouvoir connecter mon application à mon tracker de sommeil externe, afin d'analyser si mes nuits impactent positivement mon taux de rétention
