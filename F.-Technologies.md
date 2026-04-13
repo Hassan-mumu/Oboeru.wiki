@@ -131,3 +131,23 @@ Le test E2E va me permettre de simuler le parcours complet d'un utilisateur sur 
 | **Playwright (mon choix)** | Il supporte tous les navigateurs modernes, il est extrêmement rapide, et il permet d'enregistrer des vidéos des tests qui échouent. | La communauté est un peu plus petite que Cypress (car c'est plus récent). |
 | **Cypress** | Très mature, excellente documentation, et l'interface de débogage "Time-travel" est fantastique. | C'est moins performant sur les scénarios multi-onglets, et la configuration peut être capricieuse. |
 | **Selenium** | C'est le pionnier historique, ça fonctionne avec pratiquement tous les langages et navigateurs. | C'est lent, la configuration est complexe, et les tests sont souvent "flaky" (ils échouent aléatoirement). |
+
+
+## Analyse Comparative des Moteurs de Synthèse Vocale (TTS)
+
+Dans le cadre du développement du module de génération audio pour le projet Oboeru, deux solutions majeures du marché ont été évaluées : l'API Text-to-Speech d'OpenAI et Google Cloud Text-to-Speech. L'objectif était d'identifier le moteur offrant le meilleur compromis entre la qualité de restitution, la facilité d'intégration et le coût, tout en répondant aux contraintes académiques du projet et aux besoins spécifiques d'écoute passive de la cliente.
+
+### **1. Qualité vocale et réalisme**
+OpenAI propose des modèles vocaux (notamment via son modèle `tts-1`) qui se distinguent par un niveau de naturel et d'intonation extrêmement proche de la voix humaine. Google Cloud TTS offre une restitution de grande qualité avec un large panel de langues, mais conserve parfois une intonation légèrement synthétique sur des phrases longues. Pour une utilisation prolongée en véhicule, le réalisme d'OpenAI constitue un avantage ergonomique et d'apprentissage majeur.
+
+### **2. Facilité d'intégration et architecture**
+L'intégration de l'API OpenAI est minimaliste, nécessitant uniquement une clé d'authentification standard sécurisée via les variables d'environnement. À l'inverse, l'écosystème Google Cloud impose la configuration d'un projet sur sa plateforme, la gestion complexe des rôles IAM (Identity and Access Management) et l'utilisation d'un fichier de crédences au format JSON, ce qui alourdit l'architecture initiale du backend.
+
+### **3. Fonctionnalités avancées et gestion des silences**
+Google Cloud TTS prend en charge nativement le format SSML (Speech Synthesis Markup Language), permettant d'insérer des balises de pause temporelle directement dans le texte généré. OpenAI ne supporte pas le SSML, ce qui oblige à gérer les silences de manière logicielle en post-traitement.
+
+### **4. Modèle économique**
+Google Cloud propose un quota mensuel gratuit très généreux, garantissant l'absence de coûts pour une utilisation modérée. OpenAI fonctionne exclusivement sur un modèle de facturation à l'usage. Cependant, le coût d'OpenAI restant marginal (de l'ordre de 0,015 USD pour 1000 caractères), il est financièrement viable pour une phase de prototypage.
+
+### **Justification du choix technique**
+La solution OpenAI a été retenue pour le développement du Proof of Concept (PoC). Ce choix privilégie la qualité d'écoute et la rapidité de déploiement. De plus, l'absence de support SSML chez OpenAI impose le développement d'un module de post-traitement audio sur mesure en Python (manipulation de flux binaires via Pydub) pour générer les silences paramétrables. Cette contrainte technique est stratégique, car elle permet de valider de manière approfondie le pilier "Traitement du signal", exigé par les critères d'évaluation académiques du travail de fin d'études.
