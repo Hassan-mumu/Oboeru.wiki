@@ -1,4 +1,4 @@
-# B. Projet
+# 2. Projet
 ## A. Description textuelle complète
 
 Le projet consiste à développer une application automatisée destinée à la création de supports d'apprentissage audio et vidéo personnalisés. L'outil prendra en entrée des données textuelles brutes (par exemple, un fichier Excel contenant du vocabulaire, de la grammaire, ou des phrases multilingues) et se chargera de générer des fichiers médias prêts à être consommés.
