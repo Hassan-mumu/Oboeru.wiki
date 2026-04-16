@@ -39,7 +39,7 @@
 
 | Phase / Sprint | Public cible de la Démo (Qui ?) | Déroulement & Ce qui a été montré | Retours & Avis (Client/Rapporteur) | Impact sur le Sprint suivant |
 | :--- | :--- | :--- | :--- | :--- |
-| **Phase 1** | Cliente (Mme Vroman) | *(Ex: Démonstration via le terminal de la création d'un fichier MP3 à partir de son Excel)* | *(Ex: Bluffée par la voix, mais a demandé à ce que les silences soient plus longs)* | *(Ex: Augmentation de la variable de silence par défaut dans l'US-302)* |
+| **Phase 1** | Cliente (Mme Vrooman)/Rapporteur (Louis Van Dormael) | Démo de la maquette + Poc fonctionnel | temps de transition trop long, ajouts de tags(catégoriser l'audio), pouvoir mélanger les phrases dans les leçons (tager les lignes), pendant la phase de configuration avoir un aperçue de l'audio, pouvoir sélectionner la colonne source , inverser le sens de révision, avoir le nombre d'écoute sur une des leçons, se renseigner sur l'étude par répétition, se renseigner, ajouter une page dashboard des suivis utilisateurs pour observer les tendances de l'aplication.  | modification de la façon dont sont généré les audio, c'est une collection de phrase qui concatène l'audio à l'écoute, ainsi il est possible de randomiser les mots et également de les mélanger avec d'autres audios.  |
 | **Phase 2** | Rapporteur du TFE | | | |
 | **Phase 3** | Pairs / Étudiants testeurs | | | |
 | **Phase 4** | Cliente (Mme Vroman) | | | |
