@@ -1,8 +1,7 @@
-Voici la documentation complète de l'**Epic 7**, rédigée exactement selon ton modèle et ton style, prête à être copiée-collée dans ton Wiki ou ta documentation :
-
-[[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
 ---
+
 ## **Description et Vision d'affaires**
 Cet Epic est dédié à la supervision et à la gestion globale du SaaS. Contrairement aux autres Epics, il est pensé exclusivement pour l'administrateur du système (le créateur de la plateforme) et non pour l'utilisateur final. L'objectif est d'avoir une vue "hélicoptère" sur la santé de l'application : observer les grandes tendances d'utilisation, le volume de comptes créés, ou encore la charge générée par les requêtes audio. Ces métriques globales et anonymisées sont indispensables pour comprendre comment le produit vit réellement, surveiller les coûts d'infrastructure (appels API), anticiper les besoins en serveurs et prendre des décisions stratégiques (basées sur la donnée) pour l'évolution future de la plateforme.
 
@@ -32,6 +31,6 @@ Cet Epic est dédié à la supervision et à la gestion globale du SaaS. Contrai
 * **US-701 (Dashboard Administrateur) :** En tant qu'**Administrateur**, je veux avoir accès à un tableau de bord global listant les tendances d'utilisation (nombre d'inscriptions, leçons les plus générées, volume d'appels API), afin d'analyser la santé, les coûts et l'attractivité de l'application.
 * **US-702 (Sécurisation de l'espace Admin) :** En tant qu'**Administrateur**, je veux qu'une barrière de sécurité empêche catégoriquement les utilisateurs normaux d'accéder aux routes et aux données de l'interface d'administration, afin de protéger les données globales du SaaS.
 
-[[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
+[⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
 ---
