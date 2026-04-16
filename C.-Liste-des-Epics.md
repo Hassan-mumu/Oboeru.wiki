@@ -48,7 +48,7 @@ Celui-ci donne du sens à toutes les données que je vais collecter. L'objectif 
 
 J'ai prévu celui-ci pour les fonctionnalités "bonus" ou futures. Montrant que j'ai pensé à l'évolution du projet, sans que ce soit indispensable pour la version de base. Ici, je vais rassembler tout ce qui touche à la "réactivation ciblée de la mémoire" (TMR) avec l'ajout de sons neutres pour la nuit, l'analyse du sommeil via un dispositif externe, ou encore l'importation de sources alternatives comme des paquets Anki ou la reconnaissance d'images (OCR) sur des livres scannés.
 
-### [Epic 7 : Administration et Analyse Globale](#)
+### [Epic 7 : Administration et Analyse Globale](https://github.com/Hassan-mumu/Oboeru/wiki/EPIC-7-:-Administration-et-Suivi-de-la-platforme-Globale)
 
 C'est l'Epic dédié à la supervision et à la gestion globale du SaaS, pensé exclusivement pour l'administrateur du système (moi, en tant que créateur) et non pour l'utilisateur final. L'objectif ici est d'avoir une vue d'ensemble sur la santé de l'application : observer les grandes tendances d'utilisation, suivre la montée en charge des serveurs, comptabiliser le nombre d'inscriptions ou le volume d'audios générés par mois. Ces métriques globales et anonymisées me permettront de comprendre comment le produit vit réellement, de repérer d'éventuels goulets d'étranglement techniques, et de prendre des décisions chiffrées pour l'évolution future de la plateforme, tout en garantissant un service toujours fluide et stable pour les utilisateurs.
 
