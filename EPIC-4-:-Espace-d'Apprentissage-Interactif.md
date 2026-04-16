@@ -33,6 +33,8 @@ Cette épic est le point d'orgue pédagogique de l'application Oboeru. Alors que
 * **US-403 (Saisie textuelle / Mode Écrit) :** En tant qu'**Apprenant Connecté**, je veux pouvoir taper la traduction dans une zone de texte dédiée pendant le chronomètre, afin de m'entraîner à orthographier correctement les mots difficiles.
 * **US-404 (Auto-évaluation Vrai/Faux) :** En tant qu'**Apprenant Connecté**, je veux pouvoir déclarer honnêtement si j'avais la bonne réponse ou non via des boutons "Vrai" ou "Faux", afin de mesurer la qualité de ma mémorisation.
 * **US-405 (Sauvegarde de la progression) :** En tant qu'**Apprenant Connecté**, je veux que mes réussites et mes erreurs soient sauvegardées lorsque je quitte la session, afin que mon tableau de bord reflète fidèlement mes progrès.
+* **US-406 (Mode Aléatoire / Shuffle) :** En tant qu'Apprenant Connecté, je veux pouvoir mélanger l'ordre de passage de mes mots (ou mélanger plusieurs leçons entre elles), afin d'éviter que mon cerveau n'apprenne l'ordre par cœur au lieu d'apprendre le vocabulaire.
+* **US-407 (Inversion du sens de révision) :** En tant qu'Apprenant Connecté, je veux pouvoir choisir le sens d'écoute (ex: Traduction d'abord, puis Mot source), afin de m'entraîner à la compréhension orale dans les deux sens.
 
 [⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
