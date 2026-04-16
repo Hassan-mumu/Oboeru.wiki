@@ -30,6 +30,7 @@ Cette épic constitue la toute première étape vitale du parcours d'apprentissa
 * **US-203 (Identification et Mapping des colonnes) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux pouvoir vérifier et sélectionner manuellement quelle colonne contient la langue source et laquelle contient la traduction, afin d'éviter une inversion dans mes fichiers audios.
 * **US-204 (Prévisualisation des données) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux voir un tableau récapitulatif listant mes mots importés, afin de m'assurer que l'extraction s'est bien déroulée avant de lancer la génération.
 * **US-205 (Gestion des erreurs d'importation) :** En tant qu'**Utilisateur Visiteur** ou **Apprenant Connecté**, je veux recevoir un message d'erreur clair si j'importe un fichier non supporté ou corrompu, afin de comprendre pourquoi l'importation a échoué et de pouvoir corriger mon fichier.
+* **US-206 (Aperçu audio lors de la configuration) :** En tant qu'Apprenant Connecté, je veux pouvoir écouter un échantillon audio d'une de mes lignes pendant le paramétrage, afin de vérifier que la voix, l'accent et le silence me conviennent avant de valider toute la leçon.
 
 [⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
