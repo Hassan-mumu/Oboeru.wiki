@@ -27,22 +27,29 @@ Afin de minimiser les risques techniques et d'assurer un livrable fonctionnel à
     Connexion du moteur au Frontend pour obtenir une application web utilisable.
     * *TT-004 :* Configuration réseau (CORS).
     * *US-201 à US-205 :* Interface d'importation, mapping des colonnes et UX/UI (chargement).
+    * **Nouveau  US-206 : Aperçu audio lors de la configuration (Validation d'une ligne avant de tout générer).**
 * **Phase 3 : L'Écosystème SaaS (Les Comptes & La Bibliothèque)**
     Transformation du script en véritable plateforme personnalisée.
     * *TT-002 :* Conteneurisation de la DB (Docker).
     * *US-101 à US-107 :* Authentification complète et gestion de profil.
-    * *US-501, US-502 :* Bibliothèque des médias générés par l'utilisateur.
+    * **Modification  US-501, US-502, US-507 : Sauvegarde de la collection de phrases en base de données avec le système de TAGS demandé par la cliente.**
 * **Phase 4 : L'Apprentissage (Active Recall)**
     Implémentation de la logique pédagogique, sommet fonctionnel du TFE.
     * *US-401 à US-405 :* Lecteur interactif, chronomètre, auto-évaluation Vrai/Faux et sauvegarde des scores.
+    * **Nouveau  Refactoring des silences : Le lecteur gère le temps de pause dynamiquement.**
+    * **Nouveau  US-406 : Mode Aléatoire (Shuffle) pour mélanger les lignes.**
+    * **Nouveau  US-407 : Inversion du sens de révision (Jap -> Fr ou Fr -> Jap).**
 * **Phase 5 : La Data-viz et les Statistiques**
     Exploitation des données de révision pour le suivi de la rétention.
     * *US-503 à US-506 :* Tableaux de bord, graphiques, analyse Actif/Passif.
+    * **Nouveau  US-508 : Compteur d'écoutes par leçon.**
+    * **Nouveau  US-701 : Dashboard Administrateur global pour observer les tendances de l'application.**
 * **Phase 6 : Le "Polish", R&D et Bonus**
     Finalisation, automatisation et fonctionnalités expérimentales.
     * *TT-005 :* Pipeline CI/CD.
     * *US-103, US-108... :* SSO Google, abonnements.
     * *US-305, US-601+ :* Génération vidéo MP4 et R&D (OCR, Anki).
+    * *TT-005:* Documentation sur le SSR
 
 ### Linter et formatage
 Pour garantir un code propre, lisible et conforme aux standards de l'industrie, des outils d'analyse statique (Linters) sont imposés sur les deux environnements :
