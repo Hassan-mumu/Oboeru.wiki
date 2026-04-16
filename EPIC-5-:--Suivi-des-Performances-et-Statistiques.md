@@ -34,6 +34,8 @@ Cette épic donne tout son sens aux données collectées lors des sessions de r�
 * **US-504 (Analyse Actif vs Passif) :** En tant qu'**Apprenant Connecté**, je veux que mes statistiques différencient clairement le temps passé devant l'écran (Révision active) du temps d'écoute (Passif), afin de mieux jauger mon effort réel.
 * **US-505 (Taux de rétention global) :** En tant qu'**Apprenant Connecté**, je veux connaître mon pourcentage de "Mots Maîtrisés" par rapport aux erreurs, afin de savoir si ma méthode de travail actuelle est efficace.
 * **US-506 (Suggestions de révision) :** En tant qu'**Apprenant Connecté**, je veux que l'application me liste automatiquement les "Projets à consolider" (ceux où j'ai fait le plus d'erreurs), afin de cibler mes révisions intelligemment sans devoir chercher.
+* **US-507 (Catégorisation par Tags) :** En tant qu'Apprenant Connecté, je veux pouvoir attribuer des étiquettes (tags) à mes leçons ou à mes lignes de vocabulaire, afin de pouvoir les regrouper et créer des sessions d'écoute thématiques.
+* **US-508 (Compteur d'écoutes) :** En tant qu'Apprenant Connecté, je veux voir le nombre de fois où j'ai écouté une leçon, afin de suivre mon assiduité sur un thème précis.
 
 [⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
