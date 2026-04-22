@@ -33,6 +33,7 @@ Cette épic constitue le socle invisible de l'application Oboeru. L'utilisateur 
 * **TT-003 (Variables d'environnement) :** En tant qu'**Administrateur**, je veux implémenter la gestion des fichiers `.env` ignorés par Git (`.gitignore`), afin de sécuriser mes futures clés d'API externes et mots de passe.
 * **TT-004 (Configuration réseau / CORS) :** En tant qu'**Administrateur**, je veux configurer les politiques CORS sur mon serveur FastAPI, afin que mon interface Next.js soit autorisée à lui envoyer des données.
 * **TT-005 (Pipeline d'intégration CI/CD) :** En tant qu'**Administrateur**, je veux créer un fichier de configuration GitHub Actions de base, afin que mes futurs tests unitaires (Pytest/Jest) se lancent automatiquement à chaque *commit*.
+* **TT-006 (Architecture Frontend):** En tant qu'**Administrateur/Développeur**, je veux restructurer mon projet Next.js en déplaçant le code dans un dossier `src` et en adoptant une architecture par fonctionnalités (`features`). Chaque fonctionnalité encapsulera sa propre logique métier, son interface et ses états, afin de garantir une séparation stricte des responsabilités et une maintenabilité optimale. 
 
 [⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
