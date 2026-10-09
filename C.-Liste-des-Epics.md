@@ -79,11 +79,7 @@ C'est l'Epic dédié à la supervision et à la gestion globale du SaaS, pensé 
 
 ---
 
-Voici ton backlog complet et mis à jour ! J'ai intégré tes US d'origine (en conservant l'historique de la Phase 1) et j'y ai inséré de manière logique les **nouvelles US**, les **US "bis"** (suite au pivot architectural) et le **Spike**, le tout classé selon l'ordre chronologique de nos 6 phases.
-
-J'ai ajouté une balise **[NOUVEAU]** ou **[PIVOT]** à côté des ajouts pour que tu puisses les repérer en un clin d'œil.
-
----
+#### Liste des US triée par ordre des priorité
 
 * **TT-001 (Initialisation des dépôts) :** En tant qu'**Administrateur**, je veux initialiser les projets Next.js et FastAPI avec Git, afin de versionner mon code et d'avoir ma structure de base.
 * **TT-003 (Variables d'environnement) :** En tant qu'**Administrateur**, je veux implémenter la gestion des fichiers `.env` ignorés par Git (`.gitignore`), afin de sécuriser mes futures clés d'API externes et mots de passe.
@@ -135,3 +131,6 @@ J'ai ajouté une balise **[NOUVEAU]** ou **[PIVOT]** à côté des ajouts pour q
 * **[NOUVEAU] SPIKE-001 (Étude sur la Répétition Espacée - SRS) :** En tant que **Développeur**, je dois faire des recherches sur les algorithmes de Répétition Espacée (type Anki / SuperMemo) et comment les adapter à un format purement audio, afin de proposer une architecture technique viable pour de futures US d'apprentissage intelligent.
 * **US-603 (Génération Audio TMR) :** En tant qu'**Apprenant Connecté**, je veux pouvoir générer une piste audio de nuit incluant des indices sonores (sons neutres), afin d'expérimenter la réactivation ciblée de la mémoire pendant mon sommeil.
 * **US-604 (Connexion Dispositif Sommeil) :** En tant qu'**Apprenant Connecté**, je veux pouvoir connecter mon application à mon tracker de sommeil externe, afin d'analyser si mes nuits impactent positivement mon taux de rétention.
+
+
+ (cf.Backlogs du projet pour plus de détails sur les US) : 
