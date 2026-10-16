@@ -40,8 +40,8 @@ La finalité de ce projet est de fournir un outil d'aide à l'apprentissage de n
 
 ## Réunions avec le client
 
-| Date       | Sujet de la réunion | Démo présentée                | Avis du client | Suggestions du client | Avis négatifs / Points à améliorer | Autres remarques |
-|------------|---------------------|-------------------------------|----------------|-----------------------|------------------------------------|-----------------|
-|  |  | ---- |---- | ---- | ---- |
-|            |                     |                               |                |                       |                                    |                 |
-|            |                     |                               |                |                       |                                    |                 |
+| Date       | Sujet de la réunion | Démo présentée | Avis du client | Suggestions du client | Avis négatifs / Points à améliorer | Autres remarques |
+|------------|---------------------|----------------|----------------|-----------------------|------------------------------------|------------------|
+| 01/04/2026 | Présentation du sujet de TFE et acquisition du cahier des charges | Proposition théorique de la plateforme web | N/A | N/A | N/A | Compréhension de la problématique avec Mme Vroman. |
+| 16/04/2026 | Présentation de l'interface et du design | Maquette complète réalisée sur Figma | Positif | - Ajouter un aperçu audio de la voix<br>- Permettre l'inversion du sens de traduction | N/A | N/A |
+| 16/10/2026 | Présentation des fonctionnalités développées | MVP (Minimum Viable Product) | Très positif (cliente satisfaite, expérience fluide et fonctionnelle) | N/A | Aucun (rien à redire) | N/A |
