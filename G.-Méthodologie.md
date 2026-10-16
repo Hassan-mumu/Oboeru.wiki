@@ -15,7 +15,8 @@ Le projet adopte une architecture logicielle moderne de type **Monorepo**, divis
 * **Backend (Python / FastAPI) :** Moteur de l'application gérant la logique métier, le parsing de données (Pandas) et le traitement du signal audio (Pydub, API TTS).
 * **Frontend (React / Next.js) :** Interface utilisateur interactive et réactive.
 
-**Stratégie d'implémentation (Roadmap en 6 phases) :**
+### **Stratégie d'implémentation (Roadmap en 6 phases) :**
+
 Afin de minimiser les risques techniques et d'assurer un livrable fonctionnel à chaque étape clé (approche "Produit Minimum Viable"), le développement suit cet ordre chronologique strict :
 
 * **Phase 1 : Le Socle et le PoC (L'indispensable)**
