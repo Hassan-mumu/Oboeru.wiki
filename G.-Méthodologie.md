@@ -27,8 +27,7 @@ Afin de minimiser les risques techniques et d'assurer un livrable fonctionnel à
 * **Phase 2 : Le Produit Minimum Viable (L'interface Visiteur)**
     Connexion du moteur au Frontend pour obtenir une application web utilisable.
     * *TT-004 :* Configuration réseau (CORS).
-    * *US-201 à US-205 :* Interface d'importation, mapping des colonnes et UX/UI (chargement).
-    * **Nouveau  US-206 : Aperçu audio lors de la configuration (Validation d'une ligne avant de tout générer).**
+    * *US-201 à US-209 :* Interface d'importation, mapping des colonnes, configuration de l'élément audio et génération de celui-ci.
 * **Phase 3 : L'Écosystème SaaS (Les Comptes & La Bibliothèque)**
     Transformation du script en véritable plateforme personnalisée.
     * *TT-002 :* Conteneurisation de la DB (Docker).
