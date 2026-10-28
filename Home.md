@@ -1,4 +1,4 @@
-# 🎌 Bienvenue sur le Wiki d'Oboeru
+#  Bienvenue sur le Wiki d'Oboeru
 
 > **Oboeru** est un projet de Travail de Fin d'Études (TFE) visant à révolutionner et automatiser la création de supports d'étude personnalisés.
 
