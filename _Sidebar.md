@@ -1,7 +1,7 @@
 ### [0. Acceuil](https://github.com/Hassan-mumu/Oboeru/wiki)
 
 <details>
-  <summary><b>📚 Chapitres du Projet</b></summary>
+  <summary><b> Chapitres du Projet</b></summary>
   <br>
 
   * [1. Description du client](https://github.com/Hassan-mumu/Oboeru/wiki/A.-Client)
@@ -26,7 +26,7 @@
 ---
 
 <details>
-  <summary><b>🛠️ Ressources & Outils Externes</b></summary>
+  <summary><b> Ressources & Outils Externes</b></summary>
   <br>
 
   * [Gestionnaire de sources](https://github.com/toruke/Gentlebaby3000/wiki/Q.-Ressources)
