@@ -1,62 +1,64 @@
-# 5. Sprints (Phases de Développement)
+# 5. Sprints (Phases de développement)
 
-*Note : Étant donné que ce projet (TFE) est réalisé en solo, la notion de "Sprint" classique de Scrum a été adaptée pour correspondre aux 6 grandes phases de développement du projet. Le suivi quotidien s'apparente à un journal de bord de développement personnel.*
+*Note : Étant donné que ce projet (TFE) est réalisé en solo, la notion de « Sprint » classique de Scrum a été adaptée pour correspondre aux 6 grandes phases de développement du projet, recalées sur l'échéance finale de livraison fixée au **4 janvier 2027**. Le suivi quotidien s'apparente à un journal de bord de développement personnel.*
 
-## A. Planification et Bilan des Sprints (Attentes vs Réalité)
+---
+
+## A. Planification et bilan des Sprints (Attentes vs Réalité)
 
 > - **Objectif :** Comparer ce qui était prévu en début de phase avec ce qui a été réellement codé à la fin.
-> - **Règle d'or :** Si une US n'est pas terminée, elle bascule automatiquement dans le Sprint suivant (la Réalité du Sprint N devient le Prévu du Sprint N+1).
+> - **Règle d'or :** Si une US n'est pas terminée, elle bascule automatiquement dans le Sprint suivant (ou en périmètre « Évolutions futures » si elle n'est pas critique pour la remise du 4 janvier 2027).
 
-| Phase / Sprint | US Prévues (Attentes) | US Réalisées (Réalité) | Points/Heures (Prévu vs Réel) | Déroulement / Apprentissages / Ajustements |
+| Phase / Sprint (Période) | US prévues (Attentes) | US réalisées (Réalité) | Points / Heures (Prévu vs Réel) | Déroulement / Apprentissages / Ajustements |
 | :--- | :--- | :--- | :--- | :--- |
-| **Phase 1 : Le Socle et le PoC** | - TT-001 : Dépôts & Architecture<br>- TT-003 : Sécurité (.env)<br>- US-202 : Parsing Excel avec Pandas<br>- US-301 : TTS via OpenAI<br>- US-302 : Silences avec Pydub<br>- US-303 : Assemblage audio<br>- US-304 : Édition Tags MP3 | *(À remplir à la fin de la phase)* | Prévu : ~XX pts<br>Réel : *(À remplir)* | **Déroulement :** *(Ex: Choix d'OpenAI au lieu de Google)*<br>**Ajustements :** *(Ex: L'US-304 a été repoussée pour gagner du temps)* |
-| **Phase 2 : Le Produit Minimum Viable** | - TT-004 : Config réseau (CORS)<br>- US-201 : Drag & Drop<br>- US-203 : Mapping des colonnes<br>- US-204 : Prévisualisation<br>- US-205 : Gestion d'erreurs<br>- US-306 : UI de chargement | | | |
-| **Phase 3 : Écosystème SaaS** | - TT-002 : Docker DB<br>- US-101 : Inscription<br>- US-102 : Connexion<br>- US-104 : Déconnexion<br>- US-106 : Profil<br>- US-107 : Préférences globales<br>- US-501 : Bibliothèque Médias<br>- US-502 : Recherche/Tri | | | |
-| **Phase 4 : Apprentissage (Active Recall)** | - US-401 : Lecteur interactif<br>- US-402 : Chronomètre<br>- US-403 : Saisie textuelle<br>- US-404 : Auto-évaluation<br>- US-405 : Sauvegarde scores | | | |
-| **Phase 5 : Data-viz et Statistiques** | - US-503 : Tableau 7 jours<br>- US-504 : Actif vs Passif<br>- US-505 : Taux de rétention<br>- US-506 : Suggestions de révision | | | |
-| **Phase 6 : Polish et Bonus (R&D)** | - TT-005 : CI/CD Pipeline<br>- US-103 : Authentification Google<br>- US-105 : Mot de passe oublié<br>- US-108 : Abonnements<br>- US-109 : Suppression compte<br>- US-305 : Vidéo MP4<br>- Épic 6 : Expérimental | | | |
+| **Phase 1 : Le socle et le PoC**<br>*(Mars – 19 avril 2026)*<br>**Statut : Terminée** | - TT-001 : Dépôts & architecture<br>- TT-003 : Sécurité (`.env`)<br>- US-202 : Parsing Excel avec Pandas<br>- US-301 : TTS via API externe<br>- US-302 : Silences avec Pydub<br>- US-303 : Assemblage audio MP3<br>- US-304 : Édition Tags MP3 (ID3) | - TT-001 <br>- TT-003 <br>- US-202 <br>- US-301  (OpenAI `tts-1`)<br>- US-302 <br>- US-303 <br>- US-304 <br>- Maquettes Figma complètes  | Prévu : ~26 pts<br>Réel : 26 pts *(à ajuster selon heures réelles)* | **Déroulement :** Choix définitif d'OpenAI `tts-1` face à Google Cloud pour le naturel vocal. Maquettes validées le 16/04.<br>**Ajustements :** Les retours de la démo ont déclenché un pivot architectural majeur (**US-303b** : stockage par segments indépendants) ainsi que l'ajout des US-206 à US-209, US-406, US-407, US-507, US-508 et US-701/702. |
+| **Phase 2 : Le Produit Minimum Viable (MVP)**<br>*(20 avril – 18 octobre 2026)*<br>**Statut : Terminée** | - TT-004 : Config réseau (CORS)<br>- US-201 : Drag & Drop<br>- US-203 : Mapping des colonnes<br>- US-204 : Prévisualisation<br>- US-205 : Gestion d'erreurs<br>- US-206 : Aperçu audio *(ajout)*<br>- US-207 : Paramètres audio *(ajout)*<br>- US-208 : Paramètres sortie *(ajout)*<br>- US-209 : Génération MP3 *(ajout)*<br>- US-306 : UI de chargement | - TT-004 <br>- US-201 <br>- US-203 <br>- US-204 <br>- US-205 <br>- US-206 <br>- US-207 <br>- US-208 <br>- US-209 <br>- US-306  (SSE temps réel) | Prévu : ~34 pts<br>Réel : 34 pts *(à ajuster selon heures réelles)* | **Déroulement :** MVP complet et fonctionnel de bout en bout (Next.js + FastAPI). Mise en place d'une communication temps réel via **Server-Sent Events (SSE)** pour la barre de progression.<br>**Ajustements :** L'intégration des nouvelles US issues des retours clients (aperçu vocal, formulaires visuels, SSE) a allongé cette phase mais a fortement consolidé l'UX du produit. |
+| **Phase 3 : Écosystème SaaS (BDD, Comptes & Bibliothèque)**<br>*(19 octobre – 13 décembre 2026)*<br>**Statut : En cours** | - TT-002 : Docker PostgreSQL<br>- Conception MCD/MLD + Dossier d'analyse<br>- Implémentation SQLAlchemy (`database.py`, `models.py`)<br>- US-101 / 102 / 104 : Auth JWT<br>- US-106 / 107 : Profil & préférences<br>- US-303b : Sauvegarde dynamique<br>- US-501 / 502 / 507 : Bibliothèque, tri & tags | **Accompli au 01/12 :**<br>- TT-002  *(19/10)*<br>- Schémas E-A / Relationnel (10 tables) & Dictionnaire BDD <br>- Dossier d'analyse complet <br>**En cours (01/12 – 13/12) :**<br>- Modèles SQLAlchemy, Auth, US-303b, Bibliothèque & Tags | Prévu : ~38 pts<br>Réalisé au 01/12 : ~12 pts<br>Reste à faire : ~26 pts | **Déroulement :** Forte concentration sur la modélisation rigoureuse des 10 tables PostgreSQL (couvrant dès le départ les phases 4, 5 et 6) et sur la rédaction du dossier d'analyse.<br>**Ajustements :** À partir du 01/12, passage en sprint intensif sur le code backend/frontend pour boucler l'authentification et la bibliothèque avant le 13/12. |
+| **Phase 4 : Apprentissage (Active Recall)**<br>*(14 – 22 décembre 2026)*<br>**Statut : Planifiée** | - US-302b : Silences dynamiques<br>- US-401 : Lecteur interactif<br>- US-402 : Chronomètre visuel<br>- US-403 : Saisie textuelle<br>- US-404 : Auto-évaluation Vrai/Faux<br>- US-405 : Sauvegarde scores<br>- US-406 : Mode aléatoire *(ajout)*<br>- US-407 : Inversion de sens *(ajout)* | *(À remplir au 22/12/2026)* | Prévu : ~26 pts<br>Réel : *(À remplir)* | **Déroulement :** *(À remplir)*<br>**Ajustements prévus :** Sprint dédié au cœur pédagogique interactif. Priorité absolue au lecteur dynamique (`US-302b`, `US-401`, `US-402`, `US-404`, `US-405`) ; le mode écrit (`US-403`) passera en second rang si retard. |
+| **Phase 5 : Data-viz, Statistiques & Admin**<br>*(23 – 29 décembre 2026)*<br>**Statut : Planifiée** | - US-503 : Activité sur 7 jours<br>- US-504 : Actif vs Passif<br>- US-505 : Taux de rétention<br>- US-506 : Suggestions de révision<br>- US-508 : Compteur d'écoutes *(ajout)*<br>- US-701 : Dashboard Admin *(ajout)*<br>- US-702 : Sécurisation Admin *(ajout)* | *(À remplir au 29/12/2026)* | Prévu : ~21 pts<br>Réel : *(À remplir)* | **Déroulement :** *(À remplir)*<br>**Ajustements prévus :** Les tables `sessions_apprentissage`, `revisions` et `progressions` étant créées dès la Phase 3, cette phase se concentre sur les requêtes d'agrégation SQL et l'affichage graphique (Recharts / Chart.js). |
+| **Phase 6 : Finalisation, Qualité & Bonus R&D**<br>*(30 décembre 2026 – 4 janvier 2027)*<br>**Statut : Planifiée** | **Prioritaire (Livraison 04/01) :**<br>- US-109 : Suppression compte (RGPD)<br>- TT-005 : Tests Pytest/Jest + CI/CD<br>- Recette finale & stabilisation<br>**Bonus / Perspectives R&D (selon temps restant) :**<br>- US-103 (SSO Google), US-105 (Mdp oublié), US-108 (Plan), US-305 (MP4), SPIKE-001 (SRS), Épic 6 (OCR, Anki, TMR, Sommeil) | *(À remplir au 04/01/2027)* | Prévu (prioritaire) : ~13 pts<br>Réel : *(À remplir)* | **Déroulement :** *(À remplir)*<br>**Ajustements prévus :** Compte tenu de l'échéance ferme du **4 janvier 2027**, les fonctionnalités expérimentales de l'Épic 6 et les bonus non critiques sont assumés comme évolutions futures (leur socle BDD étant néanmoins déjà prêt dans PostgreSQL). |
 
+---
 
-## B. Suivi Quotidien (Dev Log Personnel)
+## B. Suivi quotidien (Dev Log personnel)
 
 > - **Objectif :** Remplacer le Daily Scrum d'équipe par un suivi de la régularité et de la résolution des points bloquants.
-> - Quand as-tu travaillé ? Sur quels outils as-tu documenté tes avancées (ex: GitHub Projects, Notion) ? As-tu eu besoin d'aide externe (Documentation, IA, Professeurs) ?
 
-| Phase / Sprint | Organisation du temps de travail | Outils de suivi des tâches | Difficultés techniques & Solutions trouvées |
+| Phase / Sprint | Organisation du temps de travail | Outils de suivi des tâches | Difficultés techniques & solutions trouvées |
 | :--- | :--- | :--- | :--- |
-| **Phase 1** | *(Ex: Sessions de 2h tous les soirs après les cours + 4h le samedi matin)* | GitHub Projects (Kanban)<br>Branches GitFlow | *(Ex: Problème d'importation de la clé API, résolu en chargeant dotenv localement dans le service).* |
-| **Phase 2** | | | |
-| **Phase 3** | | | |
-| **Phase 4** | | | |
-| **Phase 5** | | | |
-| **Phase 6** | | | |
+| **Phase 1**<br>*(Mars – 19 avril 2026)* | Sessions régulières en soirée et le week-end en parallèle des cours. | GitHub (GitFlow)<br>Wiki GitHub<br>Figma | - Chargement de la clé API OpenAI sécurisé via `python-dotenv` (`.env` ignoré par Git).<br>- Absence de SSML natif sur OpenAI TTS résolue par le développement d'un module de mixage sur mesure (`audio_mixer.py` avec `pydub` / FFmpeg).<br>- Nettoyage des cellules `NaN` et caractères spéciaux (furigana japonais) via Pandas et expressions régulières. |
+| **Phase 2**<br>*(20 avril – 18 oct. 2026)* | Développement itératif par fonctionnalité (Frontend puis liaison API) + séances de débogage dédiées. | GitHub (commits conventionnels `feat(...)`)<br>Tableau Kanban<br>Swagger UI (`/docs`) | - Blocage initial des requêtes cross-origin entre Next.js (`:3000`) et FastAPI (`:8000`) résolu par la configuration du middleware CORS (TT-004).<br>- Temps de génération longs gelant l'interface : résolution via une architecture asynchrone à tickets (`task_id` + `BackgroundTasks`) couplée à un flux **SSE** (`StreamingResponse` / `EventSource`) et un composant `ModalChargement`.<br>- Double validation client (`react-dropzone`) et serveur contre les fichiers corrompus ou > 5 Mo (US-205). |
+| **Phase 3**<br>*(19 oct. – 13 déc. 2026)* | Phase de conception approfondie (oct.–nov.), puis passage en rythme intensif quotidien à partir du 1er décembre. | Docker Desktop<br>Draw.io<br>Wiki GitHub<br>Word (Dossier d'analyse) | - Erreur `open //./pipe/dockerDesktopLinuxEngine` lors du premier `docker-compose up -d` (19/10) : démon Docker Desktop non démarré + attribut `version` obsolète nettoyé.<br>- Confusion initiale entre Schéma Entité-Association (MCD) et Schéma Relationnel (MLD) : refonte propre en deux schémas distincts (8 entités E-A → 10 tables relationnelles avec cardinalités harmonisées). |
+| **Phase 4**<br>*(14 – 22 déc. 2026)* | *(À compléter — sessions intensives planifiées sur 9 jours)* | GitHub Projects<br>PostgreSQL / VS Code | *(À compléter au fil du développement du lecteur dynamique)* |
+| **Phase 5**<br>*(23 – 29 déc. 2026)* | *(À compléter — sprint dédié analytique sur 7 jours)* | GitHub Projects<br>Swagger UI | *(À compléter au fil du développement des tableaux de bord)* |
+| **Phase 6**<br>*(30 déc. 2026 – 4 jan. 2027)* | *(À compléter — sprint final tests, CI/CD et gel avant remise du 04/01)* | GitHub Actions<br>Pytest / Jest / Playwright | *(À compléter lors de la recette finale)* |
 
+---
 
 ## C. Revues de Sprint (Démos & Validation)
 
-> - **Objectif :** Obtenir des retours extérieurs (Cliente, Rapporteur, Pairs) pour s'assurer qu'on ne développe pas dans la mauvaise direction.
-> - Les maquettes et le code ne comptent pas ici : on ne montre que le **résultat fonctionnel**.
+> - **Objectif :** Obtenir des retours extérieurs (Cliente, Rapporteur, Pairs) pour s'assurer que le développement reste aligné sur le besoin réel.
 
-| Phase / Sprint | Public cible de la Démo (Qui ?) | Déroulement & Ce qui a été montré | Retours & Avis (Client/Rapporteur) | Impact sur le Sprint suivant |
+| Phase / Sprint | Public cible de la démo | Déroulement & ce qui a été montré | Retours & avis (Client / Rapporteur) | Impact sur le Sprint suivant |
 | :--- | :--- | :--- | :--- | :--- |
-| **Phase 1** | Cliente (Mme Vrooman)/Rapporteur (Louis Van Dormael) | Démo de la maquette + Poc fonctionnel | temps de transition trop long, ajouts de tags(catégoriser l'audio), pouvoir mélanger les phrases dans les leçons (tager les lignes), pendant la phase de configuration avoir un aperçue de l'audio, pouvoir sélectionner la colonne source , inverser le sens de révision, avoir le nombre d'écoute sur une des leçons, se renseigner sur l'étude par répétition, se renseigner, ajouter une page dashboard des suivis utilisateurs pour observer les tendances de l'aplication.  | modification de la façon dont sont généré les audio, c'est une collection de phrase qui concatène l'audio à l'écoute, ainsi il est possible de randomiser les mots et également de les mélanger avec d'autres audios.  |
-| **Phase 2** | Rapporteur du TFE | | | |
-| **Phase 3** | Pairs / Étudiants testeurs | | | |
-| **Phase 4** | Cliente (Mme Vroman) | | | |
-| **Phase 5** | Rapporteur du TFE | | | |
-| **Phase 6** | Validation finale | | | |
+| **Phase 1**<br>*(Avril 2026)* | Cliente (**Mme Vroman**) et Rapporteur (**Louis Van Dormael**) | Démonstration des maquettes Figma complètes et du PoC fonctionnel de génération audio. | Temps de transition trop long ; ajout de tags pour catégoriser l'audio et les lignes ; possibilité de mélanger les phrases entre leçons ; aperçu audio pendant la configuration ; sélection manuelle de la colonne source ; inversion du sens de révision ; compteur d'écoutes par leçon ; recherche sur la répétition espacée (SRS) ; ajout d'un tableau de bord administrateur pour suivre les tendances. | Pivot architectural majeur (**US-303b**) : passage d'un bloc MP3 unique à une collection de segments individuels assemblés dynamiquement à l'écoute (permettant le mélange aléatoire et l'inversion sans régénérer l'audio). Enrichissement du backlog pour les Phases 2 à 5. |
+| **Phase 2**<br>*(Octobre 2026)* | Cliente / Rapporteur (**Mme Van DEN SCHRIECK**) | Démonstration du MVP complet : glisser-déposer, gestion des erreurs, prévisualisation, aperçu vocal, génération asynchrone avec barre de progression SSE et téléchargement MP3 tagué. | Validation de la fluidité du parcours utilisateur et de la pertinence du retour visuel temps réel (SSE). Feu vert pour passer à la persistance des données et aux comptes. | Lancement de la Phase 3 : déploiement Docker PostgreSQL (TT-002) et modélisation complète de la base de données pour couvrir toutes les futures US. |
+| **Phase 3**<br>*(Fin nov. / 13 déc. 2026)* | Rapporteur (**Mme Van DEN SCHRIECK**) + Pairs / Étudiants testeurs | Remise du dossier d'analyse (30/11) incluant MCD/MLD, sécurité RGPD et stratégie de tests ; puis démo prévue mi-décembre sur l'authentification et la bibliothèque « Mes médias ». | *(À compléter suite au feedback formatif de l'analyse et aux tests de la bibliothèque)* | Ajustements éventuels du schéma SQLAlchemy et validation du socle de stockage des segments avant d'enchaîner sur le lecteur interactif (Phase 4). |
+| **Phase 4**<br>*(22 déc. 2026)* | Cliente (**Mme Vroman**) | *(Planifié)* Démonstration du lecteur interactif (silences dynamiques à la volée, chronomètre visuel, mode aléatoire, inversion et auto-évaluation Vrai/Faux). | *(À compléter)* | Alimentation des données de sessions réelles pour bâtir les graphiques statistiques de la Phase 5. |
+| **Phase 5**<br>*(29 déc. 2026)* | Rapporteur (**Mme Van DEN SCHRIECK**) | *(Planifié)* Démonstration du tableau de bord de progression apprenant (Actif vs Passif, rétention) et de l'espace administrateur sécurisé (RBAC). | *(À compléter)* | Identification des derniers bugs et priorisation du sprint final de stabilisation. |
+| **Phase 6**<br>*(4 janvier 2027)* | Validation finale (Cliente & Rapporteur) | *(Planifié)* Recette complète de l'application déployée, exécution de la suite de tests automatisés (CI/CD) et livraison finale. | *(À compléter)* | Gel du code source pour la finalisation du mémoire et la préparation de la défense. |
 
+---
 
-## D. Rétrospective Personnelle (Amélioration Continue)
+## D. Rétrospective personnelle (Amélioration continue)
 
 > - **Objectif :** Prendre du recul sur ses propres méthodes de travail après chaque phase.
-> - Est-ce que mes estimations de temps étaient bonnes ? Qu'est-ce qui m'a fait perdre du temps ? Comment m'améliorer pour le Sprint suivant ?
 
 | Phase / Sprint | Gestion du temps (Vélocité) | Points positifs (Ce que je garde) | Axes d'amélioration (Ce que je dois changer) |
 | :--- | :--- | :--- | :--- |
-| **Phase 1** | *(Ex: Sous-estimé, l'installation de Pydub a pris plus de temps que prévu)* | *(Ex: La séparation stricte en branches GitFlow m'a évité de casser le code principal)* | *(Ex: Arrêter de coder sans relire la documentation officielle avant. Lire la doc de Next.js avant la Phase 2)* |
-| **Phase 2** | | | |
-| **Phase 3** | | | |
-| **Phase 4** | | | |
-| **Phase 5** | | | |
-| **Phase 6** | | | |
+| **Phase 1** | Charge technique légèrement sous-estimée autour de la configuration de `pydub` / FFmpeg et du nettoyage de fichiers hétérogènes, mais jalon PoC + maquettes tenu dans les temps. | Découpage propre par services Python et validation rapide des maquettes Figma avec la cliente avant de coder le frontend. | Anticiper davantage la lecture des documentations officielles avant d'implémenter une nouvelle bibliothèque. |
+| **Phase 2** | Phase plus longue que prévu initialement en raison de l'intégration de 4 nouvelles US issues des retours clients (US-206 à US-209) et de l'architecture SSE, mais le résultat est robuste. | Architecture modulaire Next.js / FastAPI, commits Git réguliers et choix du SSE plutôt que du polling (très bon rendu UX). | Mieux chiffrer l'impact calendaire lorsqu'on accepte des ajouts fonctionnels en cours de route afin de préserver la marge pour les phases suivantes. |
+| **Phase 3**<br>*(Point d'étape au 01/12)* | Retards accumulés sur le code en novembre à cause du temps nécessaire à la conception complète de la BDD (MCD/MLD) et à la rédaction du dossier d'analyse. Il reste 5 semaines jusqu'au **4 janvier 2027**. | Base de données solide et complète dès le premier coup (10 tables prêtes pour la suite) et environnement Docker fonctionnel sans polluer la machine. | Appliquer une priorisation stricte (méthode MoSCoW) jusqu'au 4 janvier : verrouiller le chemin critique (Auth → Bibliothèque → Lecteur dynamique → Stats → Tests/RGPD) et assumer les bonus R&D (Épic 6) comme perspectives futures si le temps manque. |
+| **Phase 4** | *(À compléter au 22/12/2026)* | *(À compléter)* | *(À compléter)* |
+| **Phase 5** | *(À compléter au 29/12/2026)* | *(À compléter)* | *(À compléter)* |
+| **Phase 6** | *(À compléter au 04/01/2027)* | *(À compléter)* | *(À compléter)* |
