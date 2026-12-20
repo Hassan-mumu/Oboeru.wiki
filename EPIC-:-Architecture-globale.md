@@ -35,6 +35,8 @@ Cette épic constitue le socle invisible de l'application Oboeru. L'utilisateur 
 * **TT-005 (Pipeline d'intégration CI/CD) :** En tant qu'**Administrateur**, je veux créer un fichier de configuration GitHub Actions de base, afin que mes futurs tests unitaires (Pytest/Jest) se lancent automatiquement à chaque *commit*.
 * **TT-006 (Architecture Frontend):** En tant qu'**Administrateur/Développeur**, je veux restructurer mon projet Next.js en déplaçant le code dans un dossier `src` et en adoptant une architecture par fonctionnalités (`features`). Chaque fonctionnalité encapsulera sa propre logique métier, son interface et ses états, afin de garantir une séparation stricte des responsabilités et une maintenabilité optimale. 
 
+* **TT-007 (Uniformisation UI/UX):** En tant que Développeur, je veux disposer d'un socle de styles globaux et de composants UI réutilisables (chargement, gestion d'erreurs, boutons, cartes, alertes et en-tête uniformisé), afin qu'un ajustement visuel se propage automatiquement sur toute l'application sans dupliquer le code. 
+
 [⬅️ Retour à la Liste des Epics](https://github.com/Hassan-mumu/Oboeru/wiki/C.-Liste-des-Epics)
 
 ---
